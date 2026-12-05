@@ -1,4 +1,4 @@
-package Human;
+package model;
 
 import database.DBConnection;
 
@@ -14,20 +14,14 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
 
-/**
- * Lớp TaiKhoan - Quản lý tài khoản người dùng và phân quyền.
- *
- * Hai vai trò:
- *   ADMIN  - Quản lý: toàn quyền hệ thống
- *   STAFF  - Nhân viên: quyền nghiệp vụ giới hạn
- *
- * Bảng SQL tương ứng: TaiKhoan
- */
+
 public class TaiKhoan {
 
     // ===== Hằng số vai trò =====
     public static final String VAI_TRO_ADMIN = "ADMIN";
     public static final String VAI_TRO_STAFF = "STAFF";
+    public static final String VAI_TRO_WAREHOUSE = "WAREHOUSE";
+    public static final String VAI_TRO_ACCOUNTANT = "ACCOUNTANT";
 
     private static final DateTimeFormatter DT_FMT =
             DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm:ss");
@@ -90,6 +84,14 @@ public class TaiKhoan {
         return VAI_TRO_STAFF.equals(vaiTro);
     }
 
+    public boolean isWarehouse() {
+        return VAI_TRO_WAREHOUSE.equals(vaiTro);
+    }
+
+    public boolean isAccountant() {
+        return VAI_TRO_ACCOUNTANT.equals(vaiTro);
+    }
+
     public void napTuResultSet(ResultSet rs) throws Exception {
         this.maTaiKhoan = rs.getString("maTaiKhoan");
         this.tenDangNhap = rs.getString("tenDangNhap");
@@ -138,9 +140,7 @@ public class TaiKhoan {
         this.tenDangNhap = tenDangNhap.trim().toLowerCase();
     }
 
-    /**
-     * Nhận mật khẩu dạng thường, tự động hash SHA-256 rồi lưu.
-     */
+    
     public void setMatKhauThuan(String matKhauThuan) {
         if (matKhauThuan == null || matKhauThuan.trim().isEmpty())
             throw new IllegalArgumentException("Mật khẩu không được để trống.");
@@ -150,9 +150,24 @@ public class TaiKhoan {
     }
 
     public void setVaiTro(String vaiTro) {
-        if (!VAI_TRO_ADMIN.equals(vaiTro) && !VAI_TRO_STAFF.equals(vaiTro))
-            throw new IllegalArgumentException("Vai trò phải là ADMIN hoặc STAFF.");
+        vaiTro = chuanHoaVaiTro(vaiTro);
+        if (!VAI_TRO_ADMIN.equals(vaiTro)
+                && !VAI_TRO_STAFF.equals(vaiTro)
+                && !VAI_TRO_WAREHOUSE.equals(vaiTro)
+                && !VAI_TRO_ACCOUNTANT.equals(vaiTro)) {
+            throw new IllegalArgumentException("Vai trò phải là ADMIN, STAFF, WAREHOUSE hoặc ACCOUNTANT.");
+        }
         this.vaiTro = vaiTro;
+    }
+
+    private static String chuanHoaVaiTro(String vaiTro) {
+        if (vaiTro == null || vaiTro.trim().isEmpty()) return VAI_TRO_STAFF;
+        String v = vaiTro.trim().toUpperCase();
+        if (v.equals("QUẢN LÝ") || v.equals("QUAN LY") || v.equals("QL")) return VAI_TRO_ADMIN;
+        if (v.equals("NHÂN VIÊN BÁN HÀNG") || v.equals("NHAN VIEN BAN HANG")) return VAI_TRO_STAFF;
+        if (v.equals("NHÂN VIÊN KHO") || v.equals("NHAN VIEN KHO") || v.equals("KHO")) return VAI_TRO_WAREHOUSE;
+        if (v.equals("KẾ TOÁN") || v.equals("KE TOAN")) return VAI_TRO_ACCOUNTANT;
+        return v;
     }
 
     public void setHoTen(String hoTen) {

@@ -1,0 +1,27 @@
+
+# Java compiled files
+*.class
+bin/
+out/
+target/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+db.properties
+
+# IDE files
+.idea/
+*.iml
+
+# Temporary files
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Database backups
+*.bak
+*.mdf
+*.ldf

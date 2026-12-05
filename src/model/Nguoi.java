@@ -1,6 +1,6 @@
 package model;
 
-import exception.ValidationException;
+import java.util.UUID;
 
 public abstract class Nguoi {
 
@@ -9,92 +9,138 @@ public abstract class Nguoi {
     protected String soDienThoai;
     protected String diaChi;
 
+    // ===== Constructor =====
     public Nguoi() {
+        this.maDinhDanh = taoMaTuDong();
+        this.diaChi = "";
     }
 
-    public Nguoi(String maDinhDanh, String hoTen,
-                 String soDienThoai, String diaChi) throws ValidationException {
+    public Nguoi(String hoTen, String soDienThoai, String diaChi) {
+        this.maDinhDanh = taoMaTuDong();
+        setHoTen(hoTen);
+        setSoDienThoai(soDienThoai);
+        setDiaChi(diaChi);
+    }
+
+    public Nguoi(String maDinhDanh, String hoTen, String soDienThoai, String diaChi) {
         setMaDinhDanh(maDinhDanh);
         setHoTen(hoTen);
         setSoDienThoai(soDienThoai);
         setDiaChi(diaChi);
     }
 
-    public String getMaDinhDanh() {
-        return maDinhDanh;
+    // ===== Mỗi lớp con tự định nghĩa prefix: KH, NV =====
+    protected abstract String layPrefix();
+
+    private String taoMaTuDong() {
+        String uuid = UUID.randomUUID()
+                .toString()
+                .replace("-", "")
+                .substring(0, 6)
+                .toUpperCase();
+
+        return layPrefix() + "-" + uuid;
     }
 
-    public void setMaDinhDanh(String maDinhDanh) throws ValidationException {
-        if (maDinhDanh == null || maDinhDanh.trim().isEmpty()) {
-            throw new ValidationException("Mã định danh không được để trống.");
-        }
-
-        this.maDinhDanh = maDinhDanh.trim().toUpperCase();
+    // ===== Getter =====
+    public String getMaDinhDanh() {
+        return maDinhDanh;
     }
 
     public String getHoTen() {
         return hoTen;
     }
 
-    public void setHoTen(String hoTen) throws ValidationException {
-        if (hoTen == null || hoTen.trim().isEmpty()) {
-            throw new ValidationException("Họ tên không được để trống.");
-        }
-
-        hoTen = hoTen.trim();
-
-        if (hoTen.length() < 2 || hoTen.length() > 100) {
-            throw new ValidationException("Họ tên phải từ 2 đến 100 ký tự.");
-        }
-
-        if (!hoTen.matches("[\\p{L}\\s.'-]+")) {
-            throw new ValidationException("Họ tên chỉ được chứa chữ cái, khoảng trắng, dấu chấm, dấu nháy hoặc gạch nối.");
-        }
-
-        this.hoTen = hoTen;
-    }
-
     public String getSoDienThoai() {
         return soDienThoai;
     }
 
-    public void setSoDienThoai(String soDienThoai) throws ValidationException {
+    public String getDiaChi() {
+        return diaChi == null ? "" : diaChi;
+    }
+
+    // ===== Setter có ràng buộc =====
+    public void setMaDinhDanh(String maDinhDanh) {
+        if (maDinhDanh == null || maDinhDanh.trim().isEmpty()) {
+            throw new IllegalArgumentException("Mã định danh không được để trống.");
+        }
+
+        maDinhDanh = maDinhDanh.trim().toUpperCase();
+
+        if (!maDinhDanh.matches(layPrefix() + "-[A-Z0-9]{6}")
+                && !maDinhDanh.matches(layPrefix() + "-[0-9]{6}")) {
+            throw new IllegalArgumentException(
+                    "Mã định danh không hợp lệ. Định dạng đúng: " + layPrefix() + "-XXXXXX"
+            );
+        }
+
+        this.maDinhDanh = maDinhDanh;
+    }
+
+    public void setHoTen(String hoTen) {
+        
+        this.hoTen = hoTen == null ? "" : hoTen.trim();
+    }
+
+    public void setSoDienThoai(String soDienThoai) {
         if (soDienThoai == null || soDienThoai.trim().isEmpty()) {
-            throw new ValidationException("Số điện thoại không được để trống.");
+            throw new IllegalArgumentException("Số điện thoại không được để trống.");
         }
 
         soDienThoai = soDienThoai.trim();
 
         if (!soDienThoai.matches("0[0-9]{9}")) {
-            throw new ValidationException("Số điện thoại phải có 10 chữ số và bắt đầu bằng 0.");
+            throw new IllegalArgumentException("Sdt gồm 10 chữ số nguyên dương và bắt đầu bằng số 0.");
         }
 
         this.soDienThoai = soDienThoai;
     }
 
-    public String getDiaChi() {
-        return diaChi;
-    }
-
-    public void setDiaChi(String diaChi) throws ValidationException {
-        if (diaChi == null || diaChi.trim().isEmpty()) {
-            throw new ValidationException("Địa chỉ không được để trống.");
+    
+    public void setDiaChi(String diaChi) {
+        if (diaChi == null) {
+            this.diaChi = "";
+            return;
         }
 
         diaChi = diaChi.trim();
 
         if (diaChi.length() > 200) {
-            throw new ValidationException("Địa chỉ không được vượt quá 200 ký tự.");
+            throw new IllegalArgumentException("Địa chỉ không được vượt quá 200 ký tự.");
         }
 
         this.diaChi = diaChi;
     }
 
+    // ===== Method chung cho lớp con tự xử lý =====
     public abstract void nhapThongTin();
 
     public abstract void suaThongTin();
 
-    public abstract void xuatThongTin();
+    public abstract void luuVaoSQL();
 
-    public abstract void luuVaoSQL() throws Exception;
+    public void xuatThongTin() {
+        System.out.println("Mã định danh:  " + maDinhDanh);
+        System.out.println("Họ tên:        " + hoTen);
+        System.out.println("Số điện thoại: " + soDienThoai);
+
+        if (diaChi != null && !diaChi.isBlank()) {
+            System.out.println("Địa chỉ:       " + diaChi);
+        }
+    }
+
+    // ===== So sánh theo mã định danh =====
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) return true;
+        if (!(obj instanceof Nguoi)) return false;
+
+        Nguoi other = (Nguoi) obj;
+        return maDinhDanh != null && maDinhDanh.equals(other.maDinhDanh);
+    }
+
+    @Override
+    public int hashCode() {
+        return maDinhDanh != null ? maDinhDanh.hashCode() : 0;
+    }
 }
