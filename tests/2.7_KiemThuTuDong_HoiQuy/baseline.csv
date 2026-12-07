@@ -1,0 +1,366 @@
+﻿Suite,TestId,ClassName,Method,Baseline,Description
+IT,IT-DB-01,integration.DBConnectionIT,connect,PASS,JDBC connection and SELECT 1
+IT,IT-DB-02,integration.DBConnectionIT,catalog,PASS,Correct test database
+IT,IT-DB-03,integration.DBConnectionIT,close,PASS,Close JDBC connection
+IT,IT-DT-01,integration.DoanhThuDataIT,paidAmounts,PASS,Load paid invoice amounts and quantities for revenue data
+IT,IT-DT-02,integration.DoanhThuDataIT,statusFilter,PASS,Pending and cancelled invoices absent from paid-status data
+IT,IT-DT-03,integration.DoanhThuDataIT,returnData,PASS,"Reload return quantity, gross amount and refund from SQL"
+IT,IT-DT-04,integration.DoanhThuDataIT,paymentDate,PASS,Read payment date used for revenue grouping
+IT,IT-HD-01,integration.HoaDonIT,savePending,PASS,"Save pending invoice, details and reserved stock"
+IT,IT-HD-02,integration.HoaDonIT,search,PASS,Search invoice and load persisted details
+IT,IT-HD-03,integration.HoaDonIT,edit,PASS,Update pending invoice and adjust reserved stock
+IT,IT-HD-04,integration.HoaDonIT,saveRollback,PASS,"Reject oversized order and roll back header, details and stock"
+IT,IT-HD-05,integration.HoaDonIT,editRollback,PASS,Reject oversized edit and restore original invoice and stock
+IT,IT-HD-06,integration.HoaDonIT,payWithoutPoints,PASS,Pay without points; do not deduct reserved stock twice
+IT,IT-HD-07,integration.HoaDonIT,payWithPoints,PASS,Pay using points and discount; persist amount and balance
+IT,IT-HD-08,integration.HoaDonIT,duplicatePay,PASS,Reject repeat payment without changing stock or points
+IT,IT-HD-09,integration.HoaDonIT,cancel,PASS,Cancel pending invoice and release reservation
+IT,IT-HD-10,integration.HoaDonIT,deletePending,PASS,Delete pending invoice and release reservation
+IT,IT-HD-11,integration.HoaDonIT,deletePaid,PASS,Reject deletion of paid invoice
+IT,IT-HD-12,integration.HoaDonIT,partialReturn,PASS,Partial return with restocking and proportional refund
+IT,IT-HD-13,integration.HoaDonIT,excessiveReturn,PASS,Reject return exceeding remaining purchased quantity
+IT,IT-HD-14,integration.HoaDonIT,unpaidReturn,PASS,Reject returns on an unpaid invoice
+IT,IT-KH-01,integration.KhachHangIT,insert,PASS,Insert customer and verify SQL row
+IT,IT-KH-02,integration.KhachHangIT,read,PASS,Read customer list from SQL
+IT,IT-KH-03,integration.KhachHangIT,search,PASS,Find customer by phone
+IT,IT-KH-04,integration.KhachHangIT,update,PASS,Update customer and verify SQL row
+IT,IT-KH-05,integration.KhachHangIT,points,PASS,Add loyalty points and verify SQL row
+IT,IT-KH-06,integration.KhachHangIT,delete,PASS,Delete customer and verify SQL row is absent
+IT,IT-NCC-01,integration.NhaCungCapIT,insert,PASS,Insert supplier and verify SQL row
+IT,IT-NCC-02,integration.NhaCungCapIT,read,PASS,Read supplier list from SQL
+IT,IT-NCC-03,integration.NhaCungCapIT,search,PASS,Search supplier by unique email
+IT,IT-NCC-04,integration.NhaCungCapIT,update,PASS,Update supplier and verify SQL row
+IT,IT-NCC-05,integration.NhaCungCapIT,stop,PASS,Stop supplier cooperation without deleting row
+IT,IT-NCC-06,integration.NhaCungCapIT,resume,PASS,Resume supplier cooperation
+IT,IT-NV-01,integration.NhanVienIT,insert,PASS,Insert employee and verify SQL row
+IT,IT-NV-02,integration.NhanVienIT,read,PASS,Read employee list from SQL
+IT,IT-NV-03,integration.NhanVienIT,search,PASS,Search employee by unique phone
+IT,IT-NV-04,integration.NhanVienIT,update,PASS,Update employee and verify wage and absences
+IT,IT-NV-05,integration.NhanVienIT,duplicate,PASS,Reject duplicate employee and preserve original
+IT,IT-NV-06,integration.NhanVienIT,retire,PASS,Retire employee and archive exactly one record
+IT,IT-SP-01,integration.SanPhamIT,insert,PASS,Insert product and size; verify both SQL tables
+IT,IT-SP-02,integration.SanPhamIT,read,PASS,Read product list and compare with fixture
+IT,IT-SP-03,integration.SanPhamIT,search,PASS,Search product by unique ID
+IT,IT-SP-04,integration.SanPhamIT,update,PASS,Update selling price and discount
+IT,IT-SP-05,integration.SanPhamIT,stock,PASS,Update size stock and synchronize total stock
+IT,IT-SP-06,integration.SanPhamIT,lowStock,PASS,"Low-stock threshold includes boundary, excludes higher stock"
+IT,IT-SP-07,integration.SanPhamIT,receiveStock,PASS,"Receive stock and verify receipt, supplier and total"
+IT,IT-SP-08,integration.SanPhamIT,rejectZero,PASS,Reject zero receipt quantity without changing SQL data
+IT,IT-SP-09,integration.SanPhamIT,rollback,PASS,Roll back receipt and product update after SQL stock overflow
+IT,IT-SP-10,integration.SanPhamIT,deleteUnused,PASS,Delete product without transaction history
+IT,IT-SP-11,integration.SanPhamIT,stopWithHistory,PASS,Stop selling product with transaction history
+IT,IT-SP-12,integration.SanPhamIT,restore,PASS,Restore selling status without inventing stock
+IT,IT-TK-01,integration.TaiKhoanIT,insert,PASS,Create account and verify persisted hash and role
+IT,IT-TK-02,integration.TaiKhoanIT,read,PASS,Read account list and match SQL fixture
+IT,IT-TK-03,integration.TaiKhoanIT,login,PASS,Authenticate active account and persist last login
+IT,IT-TK-04,integration.TaiKhoanIT,wrongPassword,PASS,Reject incorrect password without updating last login
+IT,IT-TK-05,integration.TaiKhoanIT,disable,PASS,Update account role and disable model login
+IT,IT-TK-06,integration.TaiKhoanIT,duplicate,PASS,Reject duplicate username and preserve existing account
+IT,IT-TK-07,integration.TaiKhoanIT,changePassword,PASS,"Change password, persist hash and authenticate with new password"
+IT,IT-TK-08,integration.TaiKhoanIT,delete,PASS,Delete fixture account and reject subsequent login
+PERF,PERF-END-01,performance.EndurancePERF,end01,PASS,"5 workers, 60 reads each, paced 3 seconds"
+PERF,PERF-LOAD-01,performance.ConcurrentLoadPERF,load01,PASS,"Mixed read workload, 1 worker"
+PERF,PERF-LOAD-02,performance.ConcurrentLoadPERF,load02,PASS,"Mixed read workload, 5 workers"
+PERF,PERF-LOAD-03,performance.ConcurrentLoadPERF,load03,PASS,"Mixed read workload, 10 workers"
+PERF,PERF-LOAD-04,performance.ConcurrentLoadPERF,load04,PASS,"Invoice list workload, 5 workers"
+PERF,PERF-RT-01,performance.ResponseTimePERF,connection,PASS,JDBC connect and SELECT 1
+PERF,PERF-RT-02,performance.ResponseTimePERF,customers,PASS,Load customers
+PERF,PERF-RT-03,performance.ResponseTimePERF,employees,PASS,Load active employees
+PERF,PERF-RT-04,performance.ResponseTimePERF,suppliers,PASS,Load suppliers
+PERF,PERF-RT-05,performance.ResponseTimePERF,products,PASS,Load product variants
+PERF,PERF-RT-06,performance.ResponseTimePERF,invoices,PASS,Load invoices with related data
+PERF,PERF-RT-07,performance.ResponseTimePERF,customerSearch,PASS,Search customer by existing identifier
+PERF,PERF-RT-08,performance.ResponseTimePERF,invoiceSearch,PASS,Search invoice by existing identifier
+PERF,PERF-STRESS-01,performance.StressPERF,stress01,PASS,"Mixed reads, 20 workers"
+PERF,PERF-STRESS-02,performance.StressPERF,stress02,PASS,"Mixed reads, 30 workers"
+PERF,PERF-TXN-01,performance.TransactionPERF,save,PASS,Save invoice and reserve stock
+PERF,PERF-TXN-02,performance.TransactionPERF,pay,PASS,Pay invoice without points
+PERF,PERF-TXN-03,performance.TransactionPERF,payPoints,PASS,Pay invoice with points and discount
+PERF,PERF-TXN-04,performance.TransactionPERF,returns,PASS,Partial return with restocking
+PERF,PERF-TXN-05,performance.TransactionPERF,cancel,PASS,Cancel invoice and release stock
+PERF,PERF-UI-01,performance.UiResponsePERF,loginTime,PASS,Admin login to visible main window
+PERF,PERF-UI-02,performance.UiResponsePERF,customers,PASS,Open customer list
+PERF,PERF-UI-03,performance.UiResponsePERF,employees,PASS,Open employee list and complete background refresh
+PERF,PERF-UI-04,performance.UiResponsePERF,suppliers,PASS,Open supplier list
+PERF,PERF-UI-05,performance.UiResponsePERF,products,PASS,Open product list
+PERF,PERF-UI-06,performance.UiResponsePERF,invoices,PASS,Open preloaded invoice list
+PERF,PERF-UI-07,performance.UiResponsePERF,revenue,PASS,Filter revenue for existing paid invoice date
+SEC,SEC-AUTH-01,system.AuthPasswordSEC,auth01,PASS,Locked account rejects its current password
+SEC,SEC-AUTH-02,system.AuthPasswordSEC,auth02,FAIL,Locked employee cannot use alternate identity credential
+SEC,SEC-AUTH-03,system.AuthPasswordSEC,auth03,FAIL,Old employee credential must not bypass changed password
+SEC,SEC-AUTH-04,system.AuthPasswordSEC,auth04,PASS,Staff cannot authenticate in administrator role
+SEC,SEC-DATA-01,system.SessionDataSEC,data01,PASS,Login and logout audit events omit synthetic credentials
+SEC,SEC-DATA-02,system.SessionDataSEC,data02,PASS,Account text representation omits password and verifier
+SEC,SEC-DATA-03,system.SessionDataSEC,data03,FAIL,Help dialog must not disclose plaintext demo credentials
+SEC,SEC-DATA-04,system.SessionDataSEC,data04,FAIL,JDBC principal is not sysadmin or database owner (hardening)
+SEC,SEC-DATA-05,system.SessionDataSEC,data05,FAIL,JDBC config requires encryption and certificate verification (hardening)
+SEC,SEC-INPUT-01,system.AuthPasswordSEC,input01,PASS,Overlong username rejected without login
+SEC,SEC-INPUT-02,system.SearchInputSEC,input02,PASS,Reject integer overflow in loyalty points
+SEC,SEC-INPUT-03,system.SearchInputSEC,input03,PASS,Reject fractional loyalty points
+SEC,SEC-INPUT-04,system.SearchInputSEC,input04,PASS,Reject customer name longer than 100 characters
+SEC,SEC-INPUT-05,system.SearchInputSEC,input05,PASS,Reject markup characters in customer name
+SEC,SEC-PWD-01,system.AuthPasswordSEC,pwd01,PASS,Stored password is not plaintext
+SEC,SEC-PWD-02,system.AuthPasswordSEC,pwd02,FAIL,Equal passwords must have distinct salted verifiers
+SEC,SEC-PWD-03,system.AuthPasswordSEC,pwd03,PASS,Password field masks typed characters
+SEC,SEC-RBAC-01,system.RoleAccessSEC,r01,PASS,ADMIN sidebar allowlist
+SEC,SEC-RBAC-02,system.RoleAccessSEC,r02,PASS,STAFF sidebar allowlist
+SEC,SEC-RBAC-03,system.RoleAccessSEC,r03,PASS,WAREHOUSE sidebar allowlist
+SEC,SEC-RBAC-04,system.RoleAccessSEC,r04,PASS,ACCOUNTANT sidebar allowlist
+SEC,SEC-RBAC-05,system.RoleAccessSEC,r05,PASS,STAFF page-entry authorization
+SEC,SEC-RBAC-06,system.RoleAccessSEC,r06,PASS,WAREHOUSE page-entry authorization
+SEC,SEC-RBAC-07,system.RoleAccessSEC,r07,PASS,ACCOUNTANT page-entry authorization
+SEC,SEC-RBAC-08,system.RoleAccessSEC,r08,PASS,STAFF cannot mutate products
+SEC,SEC-RBAC-09,system.RoleAccessSEC,r09,PASS,STAFF cannot delete customer or invoice
+SEC,SEC-RBAC-10,system.RoleAccessSEC,r10,PASS,WAREHOUSE can receive stock but cannot delete products
+SEC,SEC-RBAC-11,system.RoleAccessSEC,r11,PASS,WAREHOUSE supplier read-only
+SEC,SEC-RBAC-12,system.RoleAccessSEC,r12,PASS,ACCOUNTANT invoice read-only
+SEC,SEC-RBAC-13,system.RoleAccessSEC,r13,PASS,ACCOUNTANT personnel controls restricted to attendance
+SEC,SEC-RBAC-14,system.RoleAccessSEC,r14,PASS,STAFF revenue interface restricted to today
+SEC,SEC-SESSION-01,system.SessionDataSEC,session01,PASS,Logout disposes authenticated frame
+SEC,SEC-SESSION-02,system.SessionDataSEC,session02,PASS,New staff login does not inherit admin privileges
+SEC,SEC-SESSION-03,system.SessionDataSEC,session03,PASS,Rejected login does not create successful session or audit event
+SEC,SEC-SQL-01,system.AuthPasswordSEC,sql01,PASS,SQL-like username is rejected as literal input
+SEC,SEC-SQL-02,system.AuthPasswordSEC,sql02,PASS,SQL-like password is rejected as literal input
+SEC,SEC-SQL-03,system.SearchInputSEC,sql03,PASS,Customer search treats quotes as input
+SEC,SEC-SQL-04,system.SearchInputSEC,sql04,PASS,Employee search treats quotes as input
+SEC,SEC-SQL-05,system.SearchInputSEC,sql05,PASS,Supplier search treats quotes as input
+SEC,SEC-SQL-06,system.SearchInputSEC,sql06,PASS,Product search treats quotes as input
+SEC,SEC-SQL-07,system.SearchInputSEC,sql07,PASS,Invoice search treats quotes as input
+ST,ST-DB-01,system.DashboardST,tc01,PASS,Today's net revenue
+ST,ST-DB-02,system.DashboardST,tc02,PASS,Today's paid invoice count
+ST,ST-DB-03,system.DashboardST,tc03,PASS,Low stock count
+ST,ST-DB-04,system.DashboardST,tc04,PASS,Active product models
+ST,ST-DB-05,system.DashboardST,tc05,PASS,Low stock detail list
+ST,ST-DB-06,system.DashboardST,tc06,PASS,Best seller detail list
+ST,ST-DT-01,system.DoanhThuST,tc01,PASS,All daily revenue rows and totals
+ST,ST-DT-02,system.DoanhThuST,tc02,PASS,Inclusive date range and reset
+ST,ST-DT-03,system.DoanhThuST,tc03,PASS,One-sided date filters
+ST,ST-DT-04,system.DoanhThuST,tc04,PASS,Empty date range
+ST,ST-DT-05,system.DoanhThuST,tc05,PASS,Reject malformed and reversed ranges
+ST,ST-DT-06,system.DoanhThuST,tc06,PASS,Daily detail reconciles with database
+ST,ST-DT-07,system.DoanhThuST,tc07,PASS,Monthly and annual chart data
+ST,ST-DT-08,system.DoanhThuST,tc08,PASS,Export range and daily PDF
+ST,ST-E2E-01,system.EndToEndST,tc01,PASS,"Pending sale then payment updates inventory, loyalty and revenue"
+ST,ST-E2E-02,system.EndToEndST,tc02,PASS,Paid sale then partial return updates inventory and revenue
+ST,ST-HD-01,system.HoaDonST,tc01,PASS,Save pending invoice and reserve stock
+ST,ST-HD-02,system.HoaDonST,tc02,PASS,Empty cart rejected
+ST,ST-HD-03,system.HoaDonST,tc03,PASS,Quantity zero rejected
+ST,ST-HD-04,system.HoaDonST,tc04,PASS,Quantity beyond available inventory rejected
+ST,ST-HD-05,system.HoaDonST,tc05,PASS,"Search, status filter and invoice details"
+ST,ST-HD-06,system.HoaDonST,tc06,PASS,Payment without points and duplicate payment rejection
+ST,ST-HD-07,system.HoaDonST,tc07,PASS,Payment with loyalty points
+ST,ST-HD-08,system.HoaDonST,tc08,PASS,Cancel then delete pending invoice and release stock
+ST,ST-HD-09,system.HoaDonST,tc09,PASS,Paid invoice cannot be edited or deleted
+ST,ST-HD-10,system.HoaDonST,tc10,PASS,Export paid invoice PDF through UI
+ST,ST-HD-11,system.HoaDonST,tc11,PASS,Edit pending quantity and adjust reserved stock
+ST,ST-HD-12,system.HoaDonST,tc12,PASS,Pending invoice PDF rejected
+ST,ST-KH-01,system.KhachHangST,tc01,PASS,Add customer and verify UI and SQL
+ST,ST-KH-02,system.KhachHangST,tc02,PASS,Missing name
+ST,ST-KH-03,system.KhachHangST,tc03,PASS,Invalid phone
+ST,ST-KH-04,system.KhachHangST,tc04,PASS,Negative points
+ST,ST-KH-05,system.KhachHangST,tc05,PASS,Duplicate phone
+ST,ST-KH-06,system.KhachHangST,tc06,PASS,Search by phone and reset
+ST,ST-KH-07,system.KhachHangST,tc07,PASS,Edit name and loyalty points
+ST,ST-KH-08,system.KhachHangST,tc08,PASS,Cancel delete then confirm delete
+ST,ST-NCC-01,system.NhaCungCapST,tc01,PASS,Add supplier
+ST,ST-NCC-02,system.NhaCungCapST,tc02,PASS,Missing company name
+ST,ST-NCC-03,system.NhaCungCapST,tc03,PASS,Invalid phone and email
+ST,ST-NCC-04,system.NhaCungCapST,tc04,PASS,Duplicate company name
+ST,ST-NCC-05,system.NhaCungCapST,tc05,PASS,Search and reset
+ST,ST-NCC-06,system.NhaCungCapST,tc06,PASS,Edit supplier
+ST,ST-NCC-07,system.NhaCungCapST,tc07,PASS,Stop cooperation and filter status
+ST,ST-NCC-08,system.NhaCungCapST,tc08,PASS,Receipt details and empty result
+ST,ST-NV-01,system.NhanVienST,tc01,PASS,Add employee and automatic account
+ST,ST-NV-02,system.NhanVienST,tc02,PASS,Required name
+ST,ST-NV-03,system.NhanVienST,tc03,PASS,Invalid phone
+ST,ST-NV-04,system.NhanVienST,tc04,PASS,Underage employee
+ST,ST-NV-05,system.NhanVienST,tc05,PASS,Invalid email and negative absence
+ST,ST-NV-06,system.NhanVienST,tc06,PASS,Search and edit employee role
+ST,ST-NV-07,system.NhanVienST,tc07,PASS,Save work schedule
+ST,ST-NV-08,system.NhanVienST,tc08,PASS,Cancel then resign employee and lock account
+ST,ST-SP-01,system.SanPhamST,tc01,PASS,Add product and verify initial stock
+ST,ST-SP-02,system.SanPhamST,tc02,PASS,Missing product name
+ST,ST-SP-03,system.SanPhamST,tc03,PASS,Invalid price
+ST,ST-SP-04,system.SanPhamST,tc04,PASS,Discount outside range
+ST,ST-SP-05,system.SanPhamST,tc05,PASS,Duplicate product name
+ST,ST-SP-06,system.SanPhamST,tc06,PASS,Search and reset product list
+ST,ST-SP-07,system.SanPhamST,tc07,PASS,Update price and discount; stock fields read-only
+ST,ST-SP-08,system.SanPhamST,tc08,PASS,Receive existing size and update inventory
+ST,ST-SP-09,system.SanPhamST,tc09,PASS,Reject zero receipt quantity
+ST,ST-SP-10,system.SanPhamST,tc10,FAIL,Receive a new size for existing product
+ST,ST-SP-11,system.SanPhamST,tc11,PASS,Low stock threshold
+ST,ST-SP-12,system.SanPhamST,tc12,PASS,Delete unused product; stop and restore product with receipt
+ST,ST-TH-01,system.HoaDonST,th01,PASS,Return one item and restock
+ST,ST-TH-02,system.HoaDonST,th02,PASS,Defective return does not restock
+ST,ST-TH-03,system.HoaDonST,th03,PASS,Reject excessive quantity and cancel return
+ST,ST-TH-04,system.HoaDonST,th04,PASS,Pending invoice return rejected
+ST,ST-TK-01,system.LoginST,tc01,PASS,Empty credentials
+ST,ST-TK-02,system.LoginST,tc02,PASS,Missing password
+ST,ST-TK-03,system.LoginST,tc03,PASS,Incorrect password
+ST,ST-TK-04,system.LoginST,tc04,PASS,Unknown account
+ST,ST-TK-05,system.LoginST,tc05,PASS,Administrator login
+ST,ST-TK-06,system.LoginST,tc06,PASS,Logout
+ST,ST-TK-07,system.LoginST,tc07,PASS,Sales employee login
+ST,ST-TK-08,system.LoginST,tc08,PASS,Warehouse login
+ST,ST-TK-09,system.LoginST,tc09,PASS,Accountant login
+UT,UT-HD-01,model.HoaDonTest,tc01,PASS,Hoa don moi
+UT,UT-HD-02,model.HoaDonTest,tc02,PASS,Them san pham hop le
+UT,UT-HD-03,model.HoaDonTest,tc03,PASS,Them cung ma va size
+UT,UT-HD-04,model.HoaDonTest,tc04,PASS,Cung ma khac size
+UT,UT-HD-05,model.HoaDonTest,tc05,PASS,So luong bang 0
+UT,UT-HD-06,model.HoaDonTest,tc06,PASS,So luong am
+UT,UT-HD-07,model.HoaDonTest,tc07,PASS,Don gia bang 0
+UT,UT-HD-08,model.HoaDonTest,tc08,PASS,Don gia am
+UT,UT-HD-09,model.HoaDonTest,tc09,FAIL,Don gia NaN
+UT,UT-HD-10,model.HoaDonTest,tc10,PASS,Ma san pham rong
+UT,UT-HD-11,model.HoaDonTest,tc11,PASS,Size rong
+UT,UT-HD-12,model.HoaDonTest,tc12,PASS,Cap nhat so luong
+UT,UT-HD-13,model.HoaDonTest,tc13,PASS,Cap nhat so luong 0
+UT,UT-HD-14,model.HoaDonTest,tc14,PASS,Xoa san pham
+UT,UT-HD-15,model.HoaDonTest,tc15,PASS,Xoa san pham khong co
+UT,UT-HD-16,model.HoaDonTest,tc16,PASS,Giam gia vuot tong
+UT,UT-HD-17,model.HoaDonTest,tc17,PASS,Giam gia am
+UT,UT-HD-18,model.HoaDonTest,tc18,PASS,Thanh toan sau giam
+UT,UT-HD-19,model.HoaDonTest,tc19,PASS,Lam tron tien thanh toan
+UT,UT-HD-20,model.HoaDonTest,tc20,PASS,Doi diem trong so diem hien co
+UT,UT-HD-21,model.HoaDonTest,tc21,PASS,Doi diem khong vuot tien can tra
+UT,UT-HD-22,model.HoaDonTest,tc22,PASS,Khong dung diem
+UT,UT-HD-23,model.HoaDonTest,tc23,PASS,Diem cong theo so san pham
+UT,UT-HD-24,model.HoaDonTest,tc24,PASS,Thanh toan hoa don rong
+UT,UT-HD-25,model.HoaDonTest,tc25,PASS,Xac nhan thanh toan
+UT,UT-HD-26,model.HoaDonTest,tc26,PASS,Thanh toan lap lai
+UT,UT-HD-27,model.HoaDonTest,tc27,PASS,Them hang sau thanh toan
+UT,UT-HD-28,model.HoaDonTest,tc28,PASS,Huy hoa don cho
+UT,UT-HD-29,model.HoaDonTest,tc29,PASS,Huy hoa don da thanh toan
+UT,UT-HD-30,model.HoaDonTest,tc30,PASS,Huy hoa don hai lan
+UT,UT-KH-01,model.KhachHangTest,tc01,PASS,Điểm mặc định
+UT,UT-KH-02,model.KhachHangTest,tc02,PASS,Họ tên hợp lệ
+UT,UT-KH-03,model.KhachHangTest,tc03,PASS,Họ tên null
+UT,UT-KH-04,model.KhachHangTest,tc04,PASS,Họ tên rỗng
+UT,UT-KH-05,model.KhachHangTest,tc05,PASS,Họ tên 1 ký tự
+UT,UT-KH-06,model.KhachHangTest,tc06,PASS,Họ tên 2 ký tự
+UT,UT-KH-07,model.KhachHangTest,tc07,PASS,Họ tên 100 ký tự
+UT,UT-KH-08,model.KhachHangTest,tc08,PASS,Họ tên 101 ký tự
+UT,UT-KH-09,model.KhachHangTest,tc09,PASS,Họ tên chứa ký tự đặc biệt
+UT,UT-KH-10,model.KhachHangTest,tc10,PASS,Thiết lập điểm bằng 0
+UT,UT-KH-11,model.KhachHangTest,tc11,PASS,Thiết lập điểm âm
+UT,UT-KH-12,model.KhachHangTest,tc12,PASS,Cộng điểm hợp lệ
+UT,UT-KH-13,model.KhachHangTest,tc13,PASS,Cộng 0 điểm
+UT,UT-KH-14,model.KhachHangTest,tc14,PASS,Cộng điểm âm
+UT,UT-KH-15,model.KhachHangTest,tc15,PASS,Trừ điểm hợp lệ
+UT,UT-KH-16,model.KhachHangTest,tc16,PASS,Trừ toàn bộ điểm
+UT,UT-KH-17,model.KhachHangTest,tc17,PASS,Trừ vượt điểm hiện có
+UT,UT-KH-18,model.KhachHangTest,tc18,PASS,Trừ 0 điểm
+UT,UT-KH-19,model.KhachHangTest,tc19,PASS,Trừ điểm âm
+UT,UT-KH-20,model.KhachHangTest,tc20,FAIL,Cộng điểm gây tràn số nguyên
+UT,UT-NCC-01,model.NhaCungCapTest,tc01,PASS,Ma tu dong
+UT,UT-NCC-02,model.NhaCungCapTest,tc02,PASS,Ma chuan hoa
+UT,UT-NCC-03,model.NhaCungCapTest,tc03,PASS,Ma sai tien to
+UT,UT-NCC-04,model.NhaCungCapTest,tc04,PASS,Ma thieu ky tu
+UT,UT-NCC-05,model.NhaCungCapTest,tc05,PASS,Ten cong ty chuan hoa
+UT,UT-NCC-06,model.NhaCungCapTest,tc06,PASS,Ten cong ty rong
+UT,UT-NCC-07,model.NhaCungCapTest,tc07,PASS,So dien thoai hop le
+UT,UT-NCC-08,model.NhaCungCapTest,tc08,PASS,So dien thoai thieu so
+UT,UT-NCC-09,model.NhaCungCapTest,tc09,PASS,So dien thoai sai tien to
+UT,UT-NCC-10,model.NhaCungCapTest,tc10,PASS,Email chuan hoa
+UT,UT-NCC-11,model.NhaCungCapTest,tc11,PASS,Email sai dinh dang
+UT,UT-NCC-12,model.NhaCungCapTest,tc12,PASS,Dia chi 200 ky tu
+UT,UT-NCC-13,model.NhaCungCapTest,tc13,PASS,Dia chi 201 ky tu
+UT,UT-NCC-14,model.NhaCungCapTest,tc14,PASS,Nguoi lien he hop le
+UT,UT-NCC-15,model.NhaCungCapTest,tc15,PASS,Nguoi lien he chua so
+UT,UT-NCC-16,model.NhaCungCapTest,tc16,PASS,Mo ta null
+UT,UT-NCC-17,model.NhaCungCapTest,tc17,PASS,Mo ta 500 ky tu
+UT,UT-NCC-18,model.NhaCungCapTest,tc18,PASS,Mo ta 501 ky tu
+UT,UT-NCC-19,model.NhaCungCapTest,tc19,PASS,Trang thai mac dinh va ngung hop tac
+UT,UT-NCC-20,model.NhaCungCapTest,tc20,PASS,Trang thai khong hop le
+UT,UT-NG-01,model.NguoiTest,tc01,PASS,Tạo mã tự động
+UT,UT-NG-02,model.NguoiTest,tc02,PASS,Mã định danh hợp lệ
+UT,UT-NG-03,model.NguoiTest,tc03,PASS,Chuẩn hóa mã định danh
+UT,UT-NG-04,model.NguoiTest,tc04,PASS,Mã sai tiền tố
+UT,UT-NG-05,model.NguoiTest,tc05,PASS,Mã định danh null
+UT,UT-NG-06,model.NguoiTest,tc06,PASS,Số điện thoại hợp lệ
+UT,UT-NG-07,model.NguoiTest,tc07,PASS,Chuẩn hóa số điện thoại
+UT,UT-NG-08,model.NguoiTest,tc08,PASS,Số điện thoại thiếu chữ số
+UT,UT-NG-09,model.NguoiTest,tc09,PASS,Số điện thoại thừa chữ số
+UT,UT-NG-10,model.NguoiTest,tc10,PASS,Số điện thoại không bắt đầu bằng 0
+UT,UT-NG-11,model.NguoiTest,tc11,PASS,Địa chỉ null
+UT,UT-NG-12,model.NguoiTest,tc12,PASS,Địa chỉ 200 ký tự
+UT,UT-NG-13,model.NguoiTest,tc13,PASS,Địa chỉ 201 ký tự
+UT,UT-NG-14,model.NguoiTest,tc14,PASS,Hai đối tượng cùng mã
+UT,UT-NG-15,model.NguoiTest,tc15,PASS,Hai đối tượng khác mã
+UT,UT-NV-01,model.NhanVienTest,tc01,PASS,Tuoi dung 18
+UT,UT-NV-02,model.NhanVienTest,tc02,PASS,Tuoi duoi 18
+UT,UT-NV-03,model.NhanVienTest,tc03,PASS,Ngay sinh tuong lai
+UT,UT-NV-04,model.NhanVienTest,tc04,PASS,Ngay sinh null
+UT,UT-NV-05,model.NhanVienTest,tc05,PASS,Ngay sinh sai dinh dang
+UT,UT-NV-06,model.NhanVienTest,tc06,FAIL,Ngay sinh khong ton tai
+UT,UT-NV-07,model.NhanVienTest,tc07,PASS,Vao lam dung 18 tuoi
+UT,UT-NV-08,model.NhanVienTest,tc08,PASS,Vao lam truoc 18 tuoi
+UT,UT-NV-09,model.NhanVienTest,tc09,PASS,Vao lam trong tuong lai
+UT,UT-NV-10,model.NhanVienTest,tc10,PASS,Email chuan hoa
+UT,UT-NV-11,model.NhanVienTest,tc11,PASS,Email sai dinh dang
+UT,UT-NV-12,model.NhanVienTest,tc12,PASS,Email vuot 150 ky tu
+UT,UT-NV-13,model.NhanVienTest,tc13,PASS,CCCD hop le
+UT,UT-NV-14,model.NhanVienTest,tc14,PASS,CCCD thieu so
+UT,UT-NV-15,model.NhanVienTest,tc15,PASS,CCCD khong bat dau bang 0
+UT,UT-NV-16,model.NhanVienTest,tc16,PASS,Chuc vu rong
+UT,UT-NV-17,model.NhanVienTest,tc17,PASS,Luong bang 0
+UT,UT-NV-18,model.NhanVienTest,tc18,PASS,Luong am
+UT,UT-NV-19,model.NhanVienTest,tc19,FAIL,Luong NaN
+UT,UT-NV-20,model.NhanVienTest,tc20,PASS,So ca nghi bang 0
+UT,UT-NV-21,model.NhanVienTest,tc21,PASS,So ca nghi am
+UT,UT-NV-22,model.NhanVienTest,tc22,PASS,Don gia ban hang duoi 1 nam
+UT,UT-NV-23,model.NhanVienTest,tc23,PASS,Don gia kho dung 2 nam
+UT,UT-NV-24,model.NhanVienTest,tc24,PASS,Don gia ke toan dung 5 nam
+UT,UT-SP-01,model.SanPhamTest,tc01,PASS,Ma san pham chuan hoa
+UT,UT-SP-02,model.SanPhamTest,tc02,PASS,Ma san pham sai
+UT,UT-SP-03,model.SanPhamTest,tc03,PASS,Ten san pham rong
+UT,UT-SP-04,model.SanPhamTest,tc04,PASS,Kich co chuan hoa
+UT,UT-SP-05,model.SanPhamTest,tc05,PASS,Kich co mac dinh
+UT,UT-SP-06,model.SanPhamTest,tc06,PASS,Kich co vuot 20 ky tu
+UT,UT-SP-07,model.SanPhamTest,tc07,PASS,Kich co ky tu sai
+UT,UT-SP-08,model.SanPhamTest,tc08,PASS,Gia nhap am
+UT,UT-SP-09,model.SanPhamTest,tc09,PASS,Gia ban bang 0
+UT,UT-SP-10,model.SanPhamTest,tc10,PASS,Gia ban am
+UT,UT-SP-11,model.SanPhamTest,tc11,FAIL,Gia ban NaN
+UT,UT-SP-12,model.SanPhamTest,tc12,PASS,Giam gia 0 phan tram
+UT,UT-SP-13,model.SanPhamTest,tc13,PASS,Giam gia 100 phan tram
+UT,UT-SP-14,model.SanPhamTest,tc14,PASS,Giam gia am
+UT,UT-SP-15,model.SanPhamTest,tc15,PASS,Giam gia vuot 100
+UT,UT-SP-16,model.SanPhamTest,tc16,PASS,Gia sau giam va loi nhuan
+UT,UT-SP-17,model.SanPhamTest,tc17,PASS,Gia ban tu dong 35 phan tram
+UT,UT-SP-18,model.SanPhamTest,tc18,PASS,Ton kho am
+UT,UT-SP-19,model.SanPhamTest,tc19,PASS,Nhap them hop le
+UT,UT-SP-20,model.SanPhamTest,tc20,PASS,Nhap them bang 0
+UT,UT-SP-21,model.SanPhamTest,tc21,PASS,Xuat hang hop le
+UT,UT-SP-22,model.SanPhamTest,tc22,PASS,Xuat bang ton kho
+UT,UT-SP-23,model.SanPhamTest,tc23,PASS,Xuat vuot ton kho
+UT,UT-SP-24,model.SanPhamTest,tc24,PASS,Xuat bang 0
+UT,UT-SP-25,model.SanPhamTest,tc25,FAIL,Nhap gay tran so nguyen
+UT,UT-SP-26,model.SanPhamTest,tc26,PASS,Ngung ban
+UT,UT-TK-01,model.TaiKhoanTest,tc01,PASS,Ten dang nhap chuan hoa
+UT,UT-TK-02,model.TaiKhoanTest,tc02,PASS,Ten dang nhap 3 ky tu
+UT,UT-TK-03,model.TaiKhoanTest,tc03,PASS,Ten dang nhap 4 ky tu
+UT,UT-TK-04,model.TaiKhoanTest,tc04,PASS,Ten dang nhap 30 ky tu
+UT,UT-TK-05,model.TaiKhoanTest,tc05,PASS,Ten dang nhap 31 ky tu
+UT,UT-TK-06,model.TaiKhoanTest,tc06,PASS,Ten dang nhap ky tu sai
+UT,UT-TK-07,model.TaiKhoanTest,tc07,PASS,Ten dang nhap null
+UT,UT-TK-08,model.TaiKhoanTest,tc08,PASS,Mat khau 5 ky tu
+UT,UT-TK-09,model.TaiKhoanTest,tc09,PASS,Mat khau 6 ky tu
+UT,UT-TK-10,model.TaiKhoanTest,tc10,PASS,Mat khau trang
+UT,UT-TK-11,model.TaiKhoanTest,tc11,PASS,SHA256 gia tri tham chieu
+UT,UT-TK-12,model.TaiKhoanTest,tc12,PASS,Vai tro admin
+UT,UT-TK-13,model.TaiKhoanTest,tc13,PASS,Vai tro staff
+UT,UT-TK-14,model.TaiKhoanTest,tc14,PASS,Vai tro kho
+UT,UT-TK-15,model.TaiKhoanTest,tc15,PASS,Vai tro ke toan
+UT,UT-TK-16,model.TaiKhoanTest,tc16,PASS,Vai tro khong hop le
+UT,UT-TK-17,model.TaiKhoanTest,tc17,PASS,Email chuan hoa
+UT,UT-TK-18,model.TaiKhoanTest,tc18,PASS,Email sai dinh dang
+UT,UT-TK-19,model.TaiKhoanTest,tc19,PASS,Doi mat khau hop le
+UT,UT-TK-20,model.TaiKhoanTest,tc20,PASS,Doi mat khau cu sai
+UT,UT-TK-21,model.TaiKhoanTest,tc21,PASS,Mat khau moi trung cu
+UT,UT-TK-22,model.TaiKhoanTest,tc22,PASS,Mat khau moi qua ngan
+UT,UT-TK-23,model.TaiKhoanTest,tc23,PASS,Reset mat khau hop le
+UT,UT-TK-24,model.TaiKhoanTest,tc24,PASS,Reset mat khau qua ngan
+UT,UT-TK-25,model.TaiKhoanTest,tc25,FAIL,Reset mat khau toan khoang trang
+UT,UT-TK-26,model.TaiKhoanTest,tc26,FAIL,Doi mat khau toan khoang trang
