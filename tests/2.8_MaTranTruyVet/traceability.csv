@@ -1,0 +1,366 @@
+﻿Mã YC chính,Nhóm nghiệp vụ,Mã Test Case,Loại,Mô tả gốc (Baseline),Lớp Java,Phương thức,Baseline,Hồi quy V6,Đối chiếu,Trạng thái phát hiện,P95 (ms),Ngưỡng P95 (ms),Minh chứng XML
+FR-17,Hóa đơn,UT-HD-01,UT,Hoa don moi,model.HoaDonTest,tc01,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,UT-HD-02,UT,Them san pham hop le,model.HoaDonTest,tc02,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,UT-HD-03,UT,Them cung ma va size,model.HoaDonTest,tc03,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,UT-HD-04,UT,Cung ma khac size,model.HoaDonTest,tc04,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,UT-HD-05,UT,So luong bang 0,model.HoaDonTest,tc05,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,UT-HD-06,UT,So luong am,model.HoaDonTest,tc06,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,UT-HD-07,UT,Don gia bang 0,model.HoaDonTest,tc07,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,UT-HD-08,UT,Don gia am,model.HoaDonTest,tc08,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,UT-HD-09,UT,Don gia NaN,model.HoaDonTest,tc09,FAIL,FAIL,KNOWN_FAIL_REVIEW,Open – cần xử lý,,,reports/UT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,UT-HD-10,UT,Ma san pham rong,model.HoaDonTest,tc10,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,UT-HD-11,UT,Size rong,model.HoaDonTest,tc11,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,UT-HD-12,UT,Cap nhat so luong,model.HoaDonTest,tc12,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,UT-HD-13,UT,Cap nhat so luong 0,model.HoaDonTest,tc13,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,UT-HD-14,UT,Xoa san pham,model.HoaDonTest,tc14,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,UT-HD-15,UT,Xoa san pham khong co,model.HoaDonTest,tc15,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-19,Thanh toán,UT-HD-16,UT,Giam gia vuot tong,model.HoaDonTest,tc16,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-19,Thanh toán,UT-HD-17,UT,Giam gia am,model.HoaDonTest,tc17,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-19,Thanh toán,UT-HD-18,UT,Thanh toan sau giam,model.HoaDonTest,tc18,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-19,Thanh toán,UT-HD-19,UT,Lam tron tien thanh toan,model.HoaDonTest,tc19,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-19,Thanh toán,UT-HD-20,UT,Doi diem trong so diem hien co,model.HoaDonTest,tc20,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-19,Thanh toán,UT-HD-21,UT,Doi diem khong vuot tien can tra,model.HoaDonTest,tc21,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-19,Thanh toán,UT-HD-22,UT,Khong dung diem,model.HoaDonTest,tc22,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-19,Thanh toán,UT-HD-23,UT,Diem cong theo so san pham,model.HoaDonTest,tc23,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-19,Thanh toán,UT-HD-24,UT,Thanh toan hoa don rong,model.HoaDonTest,tc24,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-19,Thanh toán,UT-HD-25,UT,Xac nhan thanh toan,model.HoaDonTest,tc25,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-19,Thanh toán,UT-HD-26,UT,Thanh toan lap lai,model.HoaDonTest,tc26,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-19,Thanh toán,UT-HD-27,UT,Them hang sau thanh toan,model.HoaDonTest,tc27,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-20,Hóa đơn,UT-HD-28,UT,Huy hoa don cho,model.HoaDonTest,tc28,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-20,Hóa đơn,UT-HD-29,UT,Huy hoa don da thanh toan,model.HoaDonTest,tc29,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-20,Hóa đơn,UT-HD-30,UT,Huy hoa don hai lan,model.HoaDonTest,tc30,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-07,Khách hàng,UT-KH-01,UT,Điểm mặc định,model.KhachHangTest,tc01,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-06,Khách hàng,UT-KH-02,UT,Họ tên hợp lệ,model.KhachHangTest,tc02,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-06,Khách hàng,UT-KH-03,UT,Họ tên null,model.KhachHangTest,tc03,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-06,Khách hàng,UT-KH-04,UT,Họ tên rỗng,model.KhachHangTest,tc04,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-06,Khách hàng,UT-KH-05,UT,Họ tên 1 ký tự,model.KhachHangTest,tc05,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-06,Khách hàng,UT-KH-06,UT,Họ tên 2 ký tự,model.KhachHangTest,tc06,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-06,Khách hàng,UT-KH-07,UT,Họ tên 100 ký tự,model.KhachHangTest,tc07,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-06,Khách hàng,UT-KH-08,UT,Họ tên 101 ký tự,model.KhachHangTest,tc08,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-06,Khách hàng,UT-KH-09,UT,Họ tên chứa ký tự đặc biệt,model.KhachHangTest,tc09,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-07,Khách hàng,UT-KH-10,UT,Thiết lập điểm bằng 0,model.KhachHangTest,tc10,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-07,Khách hàng,UT-KH-11,UT,Thiết lập điểm âm,model.KhachHangTest,tc11,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-07,Khách hàng,UT-KH-12,UT,Cộng điểm hợp lệ,model.KhachHangTest,tc12,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-07,Khách hàng,UT-KH-13,UT,Cộng 0 điểm,model.KhachHangTest,tc13,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-07,Khách hàng,UT-KH-14,UT,Cộng điểm âm,model.KhachHangTest,tc14,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-07,Khách hàng,UT-KH-15,UT,Trừ điểm hợp lệ,model.KhachHangTest,tc15,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-07,Khách hàng,UT-KH-16,UT,Trừ toàn bộ điểm,model.KhachHangTest,tc16,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-07,Khách hàng,UT-KH-17,UT,Trừ vượt điểm hiện có,model.KhachHangTest,tc17,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-07,Khách hàng,UT-KH-18,UT,Trừ 0 điểm,model.KhachHangTest,tc18,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-07,Khách hàng,UT-KH-19,UT,Trừ điểm âm,model.KhachHangTest,tc19,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-07,Khách hàng,UT-KH-20,UT,Cộng điểm gây tràn số nguyên,model.KhachHangTest,tc20,FAIL,FAIL,KNOWN_FAIL_REVIEW,Open – cần xử lý,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-01,UT,Ma tu dong,model.NhaCungCapTest,tc01,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-02,UT,Ma chuan hoa,model.NhaCungCapTest,tc02,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-03,UT,Ma sai tien to,model.NhaCungCapTest,tc03,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-04,UT,Ma thieu ky tu,model.NhaCungCapTest,tc04,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-05,UT,Ten cong ty chuan hoa,model.NhaCungCapTest,tc05,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-06,UT,Ten cong ty rong,model.NhaCungCapTest,tc06,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-07,UT,So dien thoai hop le,model.NhaCungCapTest,tc07,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-08,UT,So dien thoai thieu so,model.NhaCungCapTest,tc08,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-09,UT,So dien thoai sai tien to,model.NhaCungCapTest,tc09,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-10,UT,Email chuan hoa,model.NhaCungCapTest,tc10,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-11,UT,Email sai dinh dang,model.NhaCungCapTest,tc11,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-12,UT,Dia chi 200 ky tu,model.NhaCungCapTest,tc12,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-13,UT,Dia chi 201 ky tu,model.NhaCungCapTest,tc13,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-14,UT,Nguoi lien he hop le,model.NhaCungCapTest,tc14,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-15,UT,Nguoi lien he chua so,model.NhaCungCapTest,tc15,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-16,UT,Mo ta null,model.NhaCungCapTest,tc16,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-17,UT,Mo ta 500 ky tu,model.NhaCungCapTest,tc17,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,UT-NCC-18,UT,Mo ta 501 ky tu,model.NhaCungCapTest,tc18,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-12,Nhà cung cấp,UT-NCC-19,UT,Trang thai mac dinh va ngung hop tac,model.NhaCungCapTest,tc19,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-12,Nhà cung cấp,UT-NCC-20,UT,Trang thai khong hop le,model.NhaCungCapTest,tc20,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-01,Dữ liệu chung,UT-NG-01,UT,Tạo mã tự động,model.NguoiTest,tc01,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-01,Dữ liệu chung,UT-NG-02,UT,Mã định danh hợp lệ,model.NguoiTest,tc02,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-01,Dữ liệu chung,UT-NG-03,UT,Chuẩn hóa mã định danh,model.NguoiTest,tc03,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-01,Dữ liệu chung,UT-NG-04,UT,Mã sai tiền tố,model.NguoiTest,tc04,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-01,Dữ liệu chung,UT-NG-05,UT,Mã định danh null,model.NguoiTest,tc05,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-01,Dữ liệu chung,UT-NG-06,UT,Số điện thoại hợp lệ,model.NguoiTest,tc06,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-01,Dữ liệu chung,UT-NG-07,UT,Chuẩn hóa số điện thoại,model.NguoiTest,tc07,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-01,Dữ liệu chung,UT-NG-08,UT,Số điện thoại thiếu chữ số,model.NguoiTest,tc08,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-01,Dữ liệu chung,UT-NG-09,UT,Số điện thoại thừa chữ số,model.NguoiTest,tc09,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-01,Dữ liệu chung,UT-NG-10,UT,Số điện thoại không bắt đầu bằng 0,model.NguoiTest,tc10,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-01,Dữ liệu chung,UT-NG-11,UT,Địa chỉ null,model.NguoiTest,tc11,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-01,Dữ liệu chung,UT-NG-12,UT,Địa chỉ 200 ký tự,model.NguoiTest,tc12,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-01,Dữ liệu chung,UT-NG-13,UT,Địa chỉ 201 ký tự,model.NguoiTest,tc13,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-01,Dữ liệu chung,UT-NG-14,UT,Hai đối tượng cùng mã,model.NguoiTest,tc14,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-01,Dữ liệu chung,UT-NG-15,UT,Hai đối tượng khác mã,model.NguoiTest,tc15,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-08,Nhân viên,UT-NV-01,UT,Tuoi dung 18,model.NhanVienTest,tc01,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-08,Nhân viên,UT-NV-02,UT,Tuoi duoi 18,model.NhanVienTest,tc02,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-08,Nhân viên,UT-NV-03,UT,Ngay sinh tuong lai,model.NhanVienTest,tc03,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-08,Nhân viên,UT-NV-04,UT,Ngay sinh null,model.NhanVienTest,tc04,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-08,Nhân viên,UT-NV-05,UT,Ngay sinh sai dinh dang,model.NhanVienTest,tc05,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-08,Nhân viên,UT-NV-06,UT,Ngay sinh khong ton tai,model.NhanVienTest,tc06,FAIL,FAIL,KNOWN_FAIL_REVIEW,Open – cần xử lý,,,reports/UT/TEST-junit-jupiter.xml
+FR-08,Nhân viên,UT-NV-07,UT,Vao lam dung 18 tuoi,model.NhanVienTest,tc07,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-08,Nhân viên,UT-NV-08,UT,Vao lam truoc 18 tuoi,model.NhanVienTest,tc08,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-08,Nhân viên,UT-NV-09,UT,Vao lam trong tuong lai,model.NhanVienTest,tc09,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-08,Nhân viên,UT-NV-10,UT,Email chuan hoa,model.NhanVienTest,tc10,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-08,Nhân viên,UT-NV-11,UT,Email sai dinh dang,model.NhanVienTest,tc11,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-08,Nhân viên,UT-NV-12,UT,Email vuot 150 ky tu,model.NhanVienTest,tc12,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-08,Nhân viên,UT-NV-13,UT,CCCD hop le,model.NhanVienTest,tc13,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-08,Nhân viên,UT-NV-14,UT,CCCD thieu so,model.NhanVienTest,tc14,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-08,Nhân viên,UT-NV-15,UT,CCCD khong bat dau bang 0,model.NhanVienTest,tc15,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-08,Nhân viên,UT-NV-16,UT,Chuc vu rong,model.NhanVienTest,tc16,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-09,Nhân viên,UT-NV-17,UT,Luong bang 0,model.NhanVienTest,tc17,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-09,Nhân viên,UT-NV-18,UT,Luong am,model.NhanVienTest,tc18,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-09,Nhân viên,UT-NV-19,UT,Luong NaN,model.NhanVienTest,tc19,FAIL,FAIL,KNOWN_FAIL_REVIEW,Open – cần xử lý,,,reports/UT/TEST-junit-jupiter.xml
+FR-09,Nhân viên,UT-NV-20,UT,So ca nghi bang 0,model.NhanVienTest,tc20,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-09,Nhân viên,UT-NV-21,UT,So ca nghi am,model.NhanVienTest,tc21,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-09,Nhân viên,UT-NV-22,UT,Don gia ban hang duoi 1 nam,model.NhanVienTest,tc22,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-09,Nhân viên,UT-NV-23,UT,Don gia kho dung 2 nam,model.NhanVienTest,tc23,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-09,Nhân viên,UT-NV-24,UT,Don gia ke toan dung 5 nam,model.NhanVienTest,tc24,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-13,Sản phẩm,UT-SP-01,UT,Ma san pham chuan hoa,model.SanPhamTest,tc01,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-13,Sản phẩm,UT-SP-02,UT,Ma san pham sai,model.SanPhamTest,tc02,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-13,Sản phẩm,UT-SP-03,UT,Ten san pham rong,model.SanPhamTest,tc03,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-13,Sản phẩm,UT-SP-04,UT,Kich co chuan hoa,model.SanPhamTest,tc04,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-13,Sản phẩm,UT-SP-05,UT,Kich co mac dinh,model.SanPhamTest,tc05,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-13,Sản phẩm,UT-SP-06,UT,Kich co vuot 20 ky tu,model.SanPhamTest,tc06,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-13,Sản phẩm,UT-SP-07,UT,Kich co ky tu sai,model.SanPhamTest,tc07,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-14,Sản phẩm,UT-SP-08,UT,Gia nhap am,model.SanPhamTest,tc08,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-14,Sản phẩm,UT-SP-09,UT,Gia ban bang 0,model.SanPhamTest,tc09,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-14,Sản phẩm,UT-SP-10,UT,Gia ban am,model.SanPhamTest,tc10,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-14,Sản phẩm,UT-SP-11,UT,Gia ban NaN,model.SanPhamTest,tc11,FAIL,FAIL,KNOWN_FAIL_REVIEW,Open – cần xử lý,,,reports/UT/TEST-junit-jupiter.xml
+FR-14,Sản phẩm,UT-SP-12,UT,Giam gia 0 phan tram,model.SanPhamTest,tc12,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-14,Sản phẩm,UT-SP-13,UT,Giam gia 100 phan tram,model.SanPhamTest,tc13,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-14,Sản phẩm,UT-SP-14,UT,Giam gia am,model.SanPhamTest,tc14,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-14,Sản phẩm,UT-SP-15,UT,Giam gia vuot 100,model.SanPhamTest,tc15,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-14,Sản phẩm,UT-SP-16,UT,Gia sau giam va loi nhuan,model.SanPhamTest,tc16,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-14,Sản phẩm,UT-SP-17,UT,Gia ban tu dong 35 phan tram,model.SanPhamTest,tc17,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-15,Tồn kho,UT-SP-18,UT,Ton kho am,model.SanPhamTest,tc18,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-15,Tồn kho,UT-SP-19,UT,Nhap them hop le,model.SanPhamTest,tc19,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-15,Tồn kho,UT-SP-20,UT,Nhap them bang 0,model.SanPhamTest,tc20,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-15,Tồn kho,UT-SP-21,UT,Xuat hang hop le,model.SanPhamTest,tc21,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-15,Tồn kho,UT-SP-22,UT,Xuat bang ton kho,model.SanPhamTest,tc22,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-15,Tồn kho,UT-SP-23,UT,Xuat vuot ton kho,model.SanPhamTest,tc23,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-15,Tồn kho,UT-SP-24,UT,Xuat bang 0,model.SanPhamTest,tc24,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-15,Tồn kho,UT-SP-25,UT,Nhap gay tran so nguyen,model.SanPhamTest,tc25,FAIL,FAIL,KNOWN_FAIL_REVIEW,Open – cần xử lý,,,reports/UT/TEST-junit-jupiter.xml
+FR-16,Sản phẩm,UT-SP-26,UT,Ngung ban,model.SanPhamTest,tc26,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-02,Tài khoản,UT-TK-01,UT,Ten dang nhap chuan hoa,model.TaiKhoanTest,tc01,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-02,Tài khoản,UT-TK-02,UT,Ten dang nhap 3 ky tu,model.TaiKhoanTest,tc02,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-02,Tài khoản,UT-TK-03,UT,Ten dang nhap 4 ky tu,model.TaiKhoanTest,tc03,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-02,Tài khoản,UT-TK-04,UT,Ten dang nhap 30 ky tu,model.TaiKhoanTest,tc04,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-02,Tài khoản,UT-TK-05,UT,Ten dang nhap 31 ky tu,model.TaiKhoanTest,tc05,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-02,Tài khoản,UT-TK-06,UT,Ten dang nhap ky tu sai,model.TaiKhoanTest,tc06,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-02,Tài khoản,UT-TK-07,UT,Ten dang nhap null,model.TaiKhoanTest,tc07,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-04,Tài khoản,UT-TK-08,UT,Mat khau 5 ky tu,model.TaiKhoanTest,tc08,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-04,Tài khoản,UT-TK-09,UT,Mat khau 6 ky tu,model.TaiKhoanTest,tc09,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-04,Tài khoản,UT-TK-10,UT,Mat khau trang,model.TaiKhoanTest,tc10,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+NFR-03,Bảo mật mật khẩu,UT-TK-11,UT,SHA256 gia tri tham chieu,model.TaiKhoanTest,tc11,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-05,Phân quyền,UT-TK-12,UT,Vai tro admin,model.TaiKhoanTest,tc12,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-05,Phân quyền,UT-TK-13,UT,Vai tro staff,model.TaiKhoanTest,tc13,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-05,Phân quyền,UT-TK-14,UT,Vai tro kho,model.TaiKhoanTest,tc14,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-05,Phân quyền,UT-TK-15,UT,Vai tro ke toan,model.TaiKhoanTest,tc15,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-05,Phân quyền,UT-TK-16,UT,Vai tro khong hop le,model.TaiKhoanTest,tc16,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-02,Tài khoản,UT-TK-17,UT,Email chuan hoa,model.TaiKhoanTest,tc17,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-02,Tài khoản,UT-TK-18,UT,Email sai dinh dang,model.TaiKhoanTest,tc18,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-04,Tài khoản,UT-TK-19,UT,Doi mat khau hop le,model.TaiKhoanTest,tc19,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-04,Tài khoản,UT-TK-20,UT,Doi mat khau cu sai,model.TaiKhoanTest,tc20,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-04,Tài khoản,UT-TK-21,UT,Mat khau moi trung cu,model.TaiKhoanTest,tc21,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-04,Tài khoản,UT-TK-22,UT,Mat khau moi qua ngan,model.TaiKhoanTest,tc22,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-04,Tài khoản,UT-TK-23,UT,Reset mat khau hop le,model.TaiKhoanTest,tc23,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-04,Tài khoản,UT-TK-24,UT,Reset mat khau qua ngan,model.TaiKhoanTest,tc24,PASS,PASS,UNCHANGED_PASS,—,,,reports/UT/TEST-junit-jupiter.xml
+FR-04,Tài khoản,UT-TK-25,UT,Reset mat khau toan khoang trang,model.TaiKhoanTest,tc25,FAIL,FAIL,KNOWN_FAIL_REVIEW,Open – cần xử lý,,,reports/UT/TEST-junit-jupiter.xml
+FR-04,Tài khoản,UT-TK-26,UT,Doi mat khau toan khoang trang,model.TaiKhoanTest,tc26,FAIL,FAIL,KNOWN_FAIL_REVIEW,Open – cần xử lý,,,reports/UT/TEST-junit-jupiter.xml
+NFR-01,Kết nối dữ liệu,IT-DB-01,IT,JDBC connection and SELECT 1,integration.DBConnectionIT,connect,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+NFR-01,Kết nối dữ liệu,IT-DB-02,IT,Correct test database,integration.DBConnectionIT,catalog,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+NFR-01,Kết nối dữ liệu,IT-DB-03,IT,Close JDBC connection,integration.DBConnectionIT,close,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-24,Doanh thu,IT-DT-01,IT,Load paid invoice amounts and quantities for revenue data,integration.DoanhThuDataIT,paidAmounts,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-24,Doanh thu,IT-DT-02,IT,Pending and cancelled invoices absent from paid-status data,integration.DoanhThuDataIT,statusFilter,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-24,Doanh thu,IT-DT-03,IT,"Reload return quantity, gross amount and refund from SQL",integration.DoanhThuDataIT,returnData,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-24,Doanh thu,IT-DT-04,IT,Read payment date used for revenue grouping,integration.DoanhThuDataIT,paymentDate,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,IT-HD-01,IT,"Save pending invoice, details and reserved stock",integration.HoaDonIT,savePending,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-18,Hóa đơn,IT-HD-02,IT,Search invoice and load persisted details,integration.HoaDonIT,search,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,IT-HD-03,IT,Update pending invoice and adjust reserved stock,integration.HoaDonIT,edit,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,IT-HD-04,IT,"Reject oversized order and roll back header, details and stock",integration.HoaDonIT,saveRollback,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,IT-HD-05,IT,Reject oversized edit and restore original invoice and stock,integration.HoaDonIT,editRollback,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-19,Thanh toán,IT-HD-06,IT,Pay without points; do not deduct reserved stock twice,integration.HoaDonIT,payWithoutPoints,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-19,Thanh toán,IT-HD-07,IT,Pay using points and discount; persist amount and balance,integration.HoaDonIT,payWithPoints,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-19,Thanh toán,IT-HD-08,IT,Reject repeat payment without changing stock or points,integration.HoaDonIT,duplicatePay,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-20,Hóa đơn,IT-HD-09,IT,Cancel pending invoice and release reservation,integration.HoaDonIT,cancel,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-20,Hóa đơn,IT-HD-10,IT,Delete pending invoice and release reservation,integration.HoaDonIT,deletePending,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-20,Hóa đơn,IT-HD-11,IT,Reject deletion of paid invoice,integration.HoaDonIT,deletePaid,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-22,Trả hàng,IT-HD-12,IT,Partial return with restocking and proportional refund,integration.HoaDonIT,partialReturn,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-22,Trả hàng,IT-HD-13,IT,Reject return exceeding remaining purchased quantity,integration.HoaDonIT,excessiveReturn,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-22,Trả hàng,IT-HD-14,IT,Reject returns on an unpaid invoice,integration.HoaDonIT,unpaidReturn,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-06,Khách hàng,IT-KH-01,IT,Insert customer and verify SQL row,integration.KhachHangIT,insert,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-06,Khách hàng,IT-KH-02,IT,Read customer list from SQL,integration.KhachHangIT,read,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-06,Khách hàng,IT-KH-03,IT,Find customer by phone,integration.KhachHangIT,search,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-06,Khách hàng,IT-KH-04,IT,Update customer and verify SQL row,integration.KhachHangIT,update,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-07,Khách hàng,IT-KH-05,IT,Add loyalty points and verify SQL row,integration.KhachHangIT,points,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-06,Khách hàng,IT-KH-06,IT,Delete customer and verify SQL row is absent,integration.KhachHangIT,delete,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-12,Nhà cung cấp,IT-NCC-01,IT,Insert supplier and verify SQL row,integration.NhaCungCapIT,insert,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-12,Nhà cung cấp,IT-NCC-02,IT,Read supplier list from SQL,integration.NhaCungCapIT,read,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-12,Nhà cung cấp,IT-NCC-03,IT,Search supplier by unique email,integration.NhaCungCapIT,search,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-12,Nhà cung cấp,IT-NCC-04,IT,Update supplier and verify SQL row,integration.NhaCungCapIT,update,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-12,Nhà cung cấp,IT-NCC-05,IT,Stop supplier cooperation without deleting row,integration.NhaCungCapIT,stop,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-12,Nhà cung cấp,IT-NCC-06,IT,Resume supplier cooperation,integration.NhaCungCapIT,resume,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-10,Nhân viên,IT-NV-01,IT,Insert employee and verify SQL row,integration.NhanVienIT,insert,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-10,Nhân viên,IT-NV-02,IT,Read employee list from SQL,integration.NhanVienIT,read,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-10,Nhân viên,IT-NV-03,IT,Search employee by unique phone,integration.NhanVienIT,search,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-10,Nhân viên,IT-NV-04,IT,Update employee and verify wage and absences,integration.NhanVienIT,update,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-10,Nhân viên,IT-NV-05,IT,Reject duplicate employee and preserve original,integration.NhanVienIT,duplicate,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-10,Nhân viên,IT-NV-06,IT,Retire employee and archive exactly one record,integration.NhanVienIT,retire,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-13,Sản phẩm,IT-SP-01,IT,Insert product and size; verify both SQL tables,integration.SanPhamIT,insert,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-13,Sản phẩm,IT-SP-02,IT,Read product list and compare with fixture,integration.SanPhamIT,read,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-13,Sản phẩm,IT-SP-03,IT,Search product by unique ID,integration.SanPhamIT,search,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-14,Sản phẩm,IT-SP-04,IT,Update selling price and discount,integration.SanPhamIT,update,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-15,Tồn kho,IT-SP-05,IT,Update size stock and synchronize total stock,integration.SanPhamIT,stock,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-15,Tồn kho,IT-SP-06,IT,"Low-stock threshold includes boundary, excludes higher stock",integration.SanPhamIT,lowStock,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-15,Tồn kho,IT-SP-07,IT,"Receive stock and verify receipt, supplier and total",integration.SanPhamIT,receiveStock,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-15,Tồn kho,IT-SP-08,IT,Reject zero receipt quantity without changing SQL data,integration.SanPhamIT,rejectZero,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-15,Tồn kho,IT-SP-09,IT,Roll back receipt and product update after SQL stock overflow,integration.SanPhamIT,rollback,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-16,Sản phẩm,IT-SP-10,IT,Delete product without transaction history,integration.SanPhamIT,deleteUnused,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-16,Sản phẩm,IT-SP-11,IT,Stop selling product with transaction history,integration.SanPhamIT,stopWithHistory,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-16,Sản phẩm,IT-SP-12,IT,Restore selling status without inventing stock,integration.SanPhamIT,restore,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-02,Tài khoản,IT-TK-01,IT,Create account and verify persisted hash and role,integration.TaiKhoanIT,insert,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-02,Tài khoản,IT-TK-02,IT,Read account list and match SQL fixture,integration.TaiKhoanIT,read,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-03,Đăng nhập,IT-TK-03,IT,Authenticate active account and persist last login,integration.TaiKhoanIT,login,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-03,Đăng nhập,IT-TK-04,IT,Reject incorrect password without updating last login,integration.TaiKhoanIT,wrongPassword,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-05,Phân quyền,IT-TK-05,IT,Update account role and disable model login,integration.TaiKhoanIT,disable,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-02,Tài khoản,IT-TK-06,IT,Reject duplicate username and preserve existing account,integration.TaiKhoanIT,duplicate,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-04,Tài khoản,IT-TK-07,IT,"Change password, persist hash and authenticate with new password",integration.TaiKhoanIT,changePassword,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-02,Tài khoản,IT-TK-08,IT,Delete fixture account and reject subsequent login,integration.TaiKhoanIT,delete,PASS,PASS,UNCHANGED_PASS,—,,,reports/IT/TEST-junit-jupiter.xml
+FR-23,Dashboard,ST-DB-01,ST,Today's net revenue,system.DashboardST,tc01,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-23,Dashboard,ST-DB-02,ST,Today's paid invoice count,system.DashboardST,tc02,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-23,Dashboard,ST-DB-03,ST,Low stock count,system.DashboardST,tc03,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-23,Dashboard,ST-DB-04,ST,Active product models,system.DashboardST,tc04,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-23,Dashboard,ST-DB-05,ST,Low stock detail list,system.DashboardST,tc05,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-23,Dashboard,ST-DB-06,ST,Best seller detail list,system.DashboardST,tc06,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-24,Doanh thu,ST-DT-01,ST,All daily revenue rows and totals,system.DoanhThuST,tc01,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-24,Doanh thu,ST-DT-02,ST,Inclusive date range and reset,system.DoanhThuST,tc02,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-24,Doanh thu,ST-DT-03,ST,One-sided date filters,system.DoanhThuST,tc03,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-24,Doanh thu,ST-DT-04,ST,Empty date range,system.DoanhThuST,tc04,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-24,Doanh thu,ST-DT-05,ST,Reject malformed and reversed ranges,system.DoanhThuST,tc05,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-24,Doanh thu,ST-DT-06,ST,Daily detail reconciles with database,system.DoanhThuST,tc06,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-24,Doanh thu,ST-DT-07,ST,Monthly and annual chart data,system.DoanhThuST,tc07,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-24,Doanh thu,ST-DT-08,ST,Export range and daily PDF,system.DoanhThuST,tc08,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-25,Liên nghiệp vụ,ST-E2E-01,ST,"Pending sale then payment updates inventory, loyalty and revenue",system.EndToEndST,tc01,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-25,Liên nghiệp vụ,ST-E2E-02,ST,Paid sale then partial return updates inventory and revenue,system.EndToEndST,tc02,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,ST-HD-01,ST,Save pending invoice and reserve stock,system.HoaDonST,tc01,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,ST-HD-02,ST,Empty cart rejected,system.HoaDonST,tc02,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,ST-HD-03,ST,Quantity zero rejected,system.HoaDonST,tc03,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,ST-HD-04,ST,Quantity beyond available inventory rejected,system.HoaDonST,tc04,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-18,Hóa đơn,ST-HD-05,ST,"Search, status filter and invoice details",system.HoaDonST,tc05,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-19,Thanh toán,ST-HD-06,ST,Payment without points and duplicate payment rejection,system.HoaDonST,tc06,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-19,Thanh toán,ST-HD-07,ST,Payment with loyalty points,system.HoaDonST,tc07,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-20,Hóa đơn,ST-HD-08,ST,Cancel then delete pending invoice and release stock,system.HoaDonST,tc08,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-19,Thanh toán,ST-HD-09,ST,Paid invoice cannot be edited or deleted,system.HoaDonST,tc09,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-21,Hóa đơn,ST-HD-10,ST,Export paid invoice PDF through UI,system.HoaDonST,tc10,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-17,Hóa đơn,ST-HD-11,ST,Edit pending quantity and adjust reserved stock,system.HoaDonST,tc11,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-21,Hóa đơn,ST-HD-12,ST,Pending invoice PDF rejected,system.HoaDonST,tc12,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-06,Khách hàng,ST-KH-01,ST,Add customer and verify UI and SQL,system.KhachHangST,tc01,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-06,Khách hàng,ST-KH-02,ST,Missing name,system.KhachHangST,tc02,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-06,Khách hàng,ST-KH-03,ST,Invalid phone,system.KhachHangST,tc03,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-07,Khách hàng,ST-KH-04,ST,Negative points,system.KhachHangST,tc04,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-06,Khách hàng,ST-KH-05,ST,Duplicate phone,system.KhachHangST,tc05,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-06,Khách hàng,ST-KH-06,ST,Search by phone and reset,system.KhachHangST,tc06,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-06,Khách hàng,ST-KH-07,ST,Edit name and loyalty points,system.KhachHangST,tc07,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-06,Khách hàng,ST-KH-08,ST,Cancel delete then confirm delete,system.KhachHangST,tc08,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-12,Nhà cung cấp,ST-NCC-01,ST,Add supplier,system.NhaCungCapST,tc01,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,ST-NCC-02,ST,Missing company name,system.NhaCungCapST,tc02,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,ST-NCC-03,ST,Invalid phone and email,system.NhaCungCapST,tc03,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-11,Nhà cung cấp,ST-NCC-04,ST,Duplicate company name,system.NhaCungCapST,tc04,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-12,Nhà cung cấp,ST-NCC-05,ST,Search and reset,system.NhaCungCapST,tc05,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-12,Nhà cung cấp,ST-NCC-06,ST,Edit supplier,system.NhaCungCapST,tc06,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-12,Nhà cung cấp,ST-NCC-07,ST,Stop cooperation and filter status,system.NhaCungCapST,tc07,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-12,Nhà cung cấp,ST-NCC-08,ST,Receipt details and empty result,system.NhaCungCapST,tc08,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-10,Nhân viên,ST-NV-01,ST,Add employee and automatic account,system.NhanVienST,tc01,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-08,Nhân viên,ST-NV-02,ST,Required name,system.NhanVienST,tc02,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-08,Nhân viên,ST-NV-03,ST,Invalid phone,system.NhanVienST,tc03,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-08,Nhân viên,ST-NV-04,ST,Underage employee,system.NhanVienST,tc04,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-09,Nhân viên,ST-NV-05,ST,Invalid email and negative absence,system.NhanVienST,tc05,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-10,Nhân viên,ST-NV-06,ST,Search and edit employee role,system.NhanVienST,tc06,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-10,Nhân viên,ST-NV-07,ST,Save work schedule,system.NhanVienST,tc07,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-10,Nhân viên,ST-NV-08,ST,Cancel then resign employee and lock account,system.NhanVienST,tc08,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-13,Sản phẩm,ST-SP-01,ST,Add product and verify initial stock,system.SanPhamST,tc01,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-13,Sản phẩm,ST-SP-02,ST,Missing product name,system.SanPhamST,tc02,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-14,Sản phẩm,ST-SP-03,ST,Invalid price,system.SanPhamST,tc03,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-14,Sản phẩm,ST-SP-04,ST,Discount outside range,system.SanPhamST,tc04,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-13,Sản phẩm,ST-SP-05,ST,Duplicate product name,system.SanPhamST,tc05,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-13,Sản phẩm,ST-SP-06,ST,Search and reset product list,system.SanPhamST,tc06,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-14,Sản phẩm,ST-SP-07,ST,Update price and discount; stock fields read-only,system.SanPhamST,tc07,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-15,Tồn kho,ST-SP-08,ST,Receive existing size and update inventory,system.SanPhamST,tc08,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-15,Tồn kho,ST-SP-09,ST,Reject zero receipt quantity,system.SanPhamST,tc09,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-15,Tồn kho,ST-SP-10,ST,Receive a new size for existing product,system.SanPhamST,tc10,FAIL,FAIL,KNOWN_FAIL_REVIEW,Open – cần xử lý,,,reports/ST/TEST-junit-jupiter.xml
+FR-15,Tồn kho,ST-SP-11,ST,Low stock threshold,system.SanPhamST,tc11,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-16,Sản phẩm,ST-SP-12,ST,Delete unused product; stop and restore product with receipt,system.SanPhamST,tc12,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-22,Trả hàng,ST-TH-01,ST,Return one item and restock,system.HoaDonST,th01,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-22,Trả hàng,ST-TH-02,ST,Defective return does not restock,system.HoaDonST,th02,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-22,Trả hàng,ST-TH-03,ST,Reject excessive quantity and cancel return,system.HoaDonST,th03,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-22,Trả hàng,ST-TH-04,ST,Pending invoice return rejected,system.HoaDonST,th04,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-03,Đăng nhập,ST-TK-01,ST,Empty credentials,system.LoginST,tc01,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-03,Đăng nhập,ST-TK-02,ST,Missing password,system.LoginST,tc02,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-03,Đăng nhập,ST-TK-03,ST,Incorrect password,system.LoginST,tc03,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-03,Đăng nhập,ST-TK-04,ST,Unknown account,system.LoginST,tc04,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-03,Đăng nhập,ST-TK-05,ST,Administrator login,system.LoginST,tc05,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+NFR-06,Phiên đăng nhập,ST-TK-06,ST,Logout,system.LoginST,tc06,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-03,Đăng nhập,ST-TK-07,ST,Sales employee login,system.LoginST,tc07,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-03,Đăng nhập,ST-TK-08,ST,Warehouse login,system.LoginST,tc08,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+FR-03,Đăng nhập,ST-TK-09,ST,Accountant login,system.LoginST,tc09,PASS,PASS,UNCHANGED_PASS,—,,,reports/ST/TEST-junit-jupiter.xml
+NFR-02,Bảo mật xác thực,SEC-AUTH-01,SEC,Locked account rejects its current password,system.AuthPasswordSEC,auth01,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-02,Bảo mật xác thực,SEC-AUTH-02,SEC,Locked employee cannot use alternate identity credential,system.AuthPasswordSEC,auth02,FAIL,FAIL,KNOWN_FAIL_REVIEW,Open – cần xử lý,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-02,Bảo mật xác thực,SEC-AUTH-03,SEC,Old employee credential must not bypass changed password,system.AuthPasswordSEC,auth03,FAIL,FAIL,KNOWN_FAIL_REVIEW,Open – cần xử lý,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-02,Bảo mật xác thực,SEC-AUTH-04,SEC,Staff cannot authenticate in administrator role,system.AuthPasswordSEC,auth04,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-07,Bảo mật dữ liệu,SEC-DATA-01,SEC,Login and logout audit events omit synthetic credentials,system.SessionDataSEC,data01,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-07,Bảo mật dữ liệu,SEC-DATA-02,SEC,Account text representation omits password and verifier,system.SessionDataSEC,data02,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-07,Bảo mật dữ liệu,SEC-DATA-03,SEC,Help dialog must not disclose plaintext demo credentials,system.SessionDataSEC,data03,FAIL,FAIL,KNOWN_FAIL_REVIEW,Open – cần xử lý,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-08,Cấu hình an toàn,SEC-DATA-04,SEC,JDBC principal is not sysadmin or database owner (hardening),system.SessionDataSEC,data04,FAIL,FAIL,KNOWN_FAIL_REVIEW,Open – cần xử lý,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-08,Cấu hình an toàn,SEC-DATA-05,SEC,JDBC config requires encryption and certificate verification (hardening),system.SessionDataSEC,data05,FAIL,FAIL,KNOWN_FAIL_REVIEW,Open – cần xử lý,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-05,Bảo mật đầu vào,SEC-INPUT-01,SEC,Overlong username rejected without login,system.AuthPasswordSEC,input01,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-05,Bảo mật đầu vào,SEC-INPUT-02,SEC,Reject integer overflow in loyalty points,system.SearchInputSEC,input02,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-05,Bảo mật đầu vào,SEC-INPUT-03,SEC,Reject fractional loyalty points,system.SearchInputSEC,input03,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-05,Bảo mật đầu vào,SEC-INPUT-04,SEC,Reject customer name longer than 100 characters,system.SearchInputSEC,input04,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-05,Bảo mật đầu vào,SEC-INPUT-05,SEC,Reject markup characters in customer name,system.SearchInputSEC,input05,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-03,Bảo mật mật khẩu,SEC-PWD-01,SEC,Stored password is not plaintext,system.AuthPasswordSEC,pwd01,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-03,Bảo mật mật khẩu,SEC-PWD-02,SEC,Equal passwords must have distinct salted verifiers,system.AuthPasswordSEC,pwd02,FAIL,FAIL,KNOWN_FAIL_REVIEW,Open – cần xử lý,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-03,Bảo mật mật khẩu,SEC-PWD-03,SEC,Password field masks typed characters,system.AuthPasswordSEC,pwd03,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-04,Kiểm soát truy cập,SEC-RBAC-01,SEC,ADMIN sidebar allowlist,system.RoleAccessSEC,r01,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-04,Kiểm soát truy cập,SEC-RBAC-02,SEC,STAFF sidebar allowlist,system.RoleAccessSEC,r02,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-04,Kiểm soát truy cập,SEC-RBAC-03,SEC,WAREHOUSE sidebar allowlist,system.RoleAccessSEC,r03,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-04,Kiểm soát truy cập,SEC-RBAC-04,SEC,ACCOUNTANT sidebar allowlist,system.RoleAccessSEC,r04,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-04,Kiểm soát truy cập,SEC-RBAC-05,SEC,STAFF page-entry authorization,system.RoleAccessSEC,r05,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-04,Kiểm soát truy cập,SEC-RBAC-06,SEC,WAREHOUSE page-entry authorization,system.RoleAccessSEC,r06,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-04,Kiểm soát truy cập,SEC-RBAC-07,SEC,ACCOUNTANT page-entry authorization,system.RoleAccessSEC,r07,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-04,Kiểm soát truy cập,SEC-RBAC-08,SEC,STAFF cannot mutate products,system.RoleAccessSEC,r08,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-04,Kiểm soát truy cập,SEC-RBAC-09,SEC,STAFF cannot delete customer or invoice,system.RoleAccessSEC,r09,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-04,Kiểm soát truy cập,SEC-RBAC-10,SEC,WAREHOUSE can receive stock but cannot delete products,system.RoleAccessSEC,r10,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-04,Kiểm soát truy cập,SEC-RBAC-11,SEC,WAREHOUSE supplier read-only,system.RoleAccessSEC,r11,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-04,Kiểm soát truy cập,SEC-RBAC-12,SEC,ACCOUNTANT invoice read-only,system.RoleAccessSEC,r12,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-04,Kiểm soát truy cập,SEC-RBAC-13,SEC,ACCOUNTANT personnel controls restricted to attendance,system.RoleAccessSEC,r13,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-04,Kiểm soát truy cập,SEC-RBAC-14,SEC,STAFF revenue interface restricted to today,system.RoleAccessSEC,r14,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-06,Phiên đăng nhập,SEC-SESSION-01,SEC,Logout disposes authenticated frame,system.SessionDataSEC,session01,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-06,Phiên đăng nhập,SEC-SESSION-02,SEC,New staff login does not inherit admin privileges,system.SessionDataSEC,session02,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-06,Phiên đăng nhập,SEC-SESSION-03,SEC,Rejected login does not create successful session or audit event,system.SessionDataSEC,session03,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-05,Bảo mật đầu vào,SEC-SQL-01,SEC,SQL-like username is rejected as literal input,system.AuthPasswordSEC,sql01,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-05,Bảo mật đầu vào,SEC-SQL-02,SEC,SQL-like password is rejected as literal input,system.AuthPasswordSEC,sql02,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-05,Bảo mật đầu vào,SEC-SQL-03,SEC,Customer search treats quotes as input,system.SearchInputSEC,sql03,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-05,Bảo mật đầu vào,SEC-SQL-04,SEC,Employee search treats quotes as input,system.SearchInputSEC,sql04,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-05,Bảo mật đầu vào,SEC-SQL-05,SEC,Supplier search treats quotes as input,system.SearchInputSEC,sql05,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-05,Bảo mật đầu vào,SEC-SQL-06,SEC,Product search treats quotes as input,system.SearchInputSEC,sql06,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-05,Bảo mật đầu vào,SEC-SQL-07,SEC,Invoice search treats quotes as input,system.SearchInputSEC,sql07,PASS,PASS,UNCHANGED_PASS,—,,,reports/SEC/TEST-junit-jupiter.xml
+NFR-14,Ổn định ngắn hạn,PERF-END-01,PERF,"5 workers, 60 reads each, paced 3 seconds",performance.EndurancePERF,end01,PASS,PASS,UNCHANGED_PASS,—,1232.859,3500.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-11,Tải đồng thời,PERF-LOAD-01,PERF,"Mixed read workload, 1 worker",performance.ConcurrentLoadPERF,load01,PASS,PASS,UNCHANGED_PASS,—,995.378,2500.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-11,Tải đồng thời,PERF-LOAD-02,PERF,"Mixed read workload, 5 workers",performance.ConcurrentLoadPERF,load02,PASS,PASS,UNCHANGED_PASS,—,220.331,3500.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-11,Tải đồng thời,PERF-LOAD-03,PERF,"Mixed read workload, 10 workers",performance.ConcurrentLoadPERF,load03,PASS,PASS,UNCHANGED_PASS,—,405.057,5000.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-11,Tải đồng thời,PERF-LOAD-04,PERF,"Invoice list workload, 5 workers",performance.ConcurrentLoadPERF,load04,PASS,PASS,UNCHANGED_PASS,—,467.866,5000.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-09,Hiệu năng đọc,PERF-RT-01,PERF,JDBC connect and SELECT 1,performance.ResponseTimePERF,connection,PASS,PASS,UNCHANGED_PASS,—,81.963,1500.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-09,Hiệu năng đọc,PERF-RT-02,PERF,Load customers,performance.ResponseTimePERF,customers,PASS,PASS,UNCHANGED_PASS,—,92.604,1000.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-09,Hiệu năng đọc,PERF-RT-03,PERF,Load active employees,performance.ResponseTimePERF,employees,PASS,PASS,UNCHANGED_PASS,—,159.277,1500.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-09,Hiệu năng đọc,PERF-RT-04,PERF,Load suppliers,performance.ResponseTimePERF,suppliers,PASS,PASS,UNCHANGED_PASS,—,100.144,1000.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-09,Hiệu năng đọc,PERF-RT-05,PERF,Load product variants,performance.ResponseTimePERF,products,PASS,PASS,UNCHANGED_PASS,—,161.718,1500.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-09,Hiệu năng đọc,PERF-RT-06,PERF,Load invoices with related data,performance.ResponseTimePERF,invoices,PASS,PASS,UNCHANGED_PASS,—,160.94,2500.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-09,Hiệu năng đọc,PERF-RT-07,PERF,Search customer by existing identifier,performance.ResponseTimePERF,customerSearch,PASS,PASS,UNCHANGED_PASS,—,100.903,1000.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-09,Hiệu năng đọc,PERF-RT-08,PERF,Search invoice by existing identifier,performance.ResponseTimePERF,invoiceSearch,PASS,PASS,UNCHANGED_PASS,—,116.612,1500.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-13,Tải cao,PERF-STRESS-01,PERF,"Mixed reads, 20 workers",performance.StressPERF,stress01,PASS,PASS,UNCHANGED_PASS,—,625.728,7500.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-13,Tải cao,PERF-STRESS-02,PERF,"Mixed reads, 30 workers",performance.StressPERF,stress02,PASS,PASS,UNCHANGED_PASS,—,890.056,10000.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-12,Hiệu năng giao dịch,PERF-TXN-01,PERF,Save invoice and reserve stock,performance.TransactionPERF,save,PASS,PASS,UNCHANGED_PASS,—,142.188,1500.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-12,Hiệu năng giao dịch,PERF-TXN-02,PERF,Pay invoice without points,performance.TransactionPERF,pay,PASS,PASS,UNCHANGED_PASS,—,138.345,2000.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-12,Hiệu năng giao dịch,PERF-TXN-03,PERF,Pay invoice with points and discount,performance.TransactionPERF,payPoints,PASS,PASS,UNCHANGED_PASS,—,58.56,2000.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-12,Hiệu năng giao dịch,PERF-TXN-04,PERF,Partial return with restocking,performance.TransactionPERF,returns,PASS,PASS,UNCHANGED_PASS,—,181.454,2000.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-12,Hiệu năng giao dịch,PERF-TXN-05,PERF,Cancel invoice and release stock,performance.TransactionPERF,cancel,PASS,PASS,UNCHANGED_PASS,—,164.36,1500.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-10,Hiệu năng giao diện,PERF-UI-01,PERF,Admin login to visible main window,performance.UiResponsePERF,loginTime,PASS,PASS,UNCHANGED_PASS,—,3021.384,5000.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-10,Hiệu năng giao diện,PERF-UI-02,PERF,Open customer list,performance.UiResponsePERF,customers,PASS,PASS,UNCHANGED_PASS,—,241.142,2000.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-10,Hiệu năng giao diện,PERF-UI-03,PERF,Open employee list and complete background refresh,performance.UiResponsePERF,employees,PASS,PASS,UNCHANGED_PASS,—,4194.586,10000.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-10,Hiệu năng giao diện,PERF-UI-04,PERF,Open supplier list,performance.UiResponsePERF,suppliers,PASS,PASS,UNCHANGED_PASS,—,265.658,2000.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-10,Hiệu năng giao diện,PERF-UI-05,PERF,Open product list,performance.UiResponsePERF,products,PASS,PASS,UNCHANGED_PASS,—,331.43,2500.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-10,Hiệu năng giao diện,PERF-UI-06,PERF,Open preloaded invoice list,performance.UiResponsePERF,invoices,PASS,PASS,UNCHANGED_PASS,—,190.946,2500.0,reports/PERF/TEST-junit-jupiter.xml
+NFR-10,Hiệu năng giao diện,PERF-UI-07,PERF,Filter revenue for existing paid invoice date,performance.UiResponsePERF,revenue,PASS,PASS,UNCHANGED_PASS,—,240.015,2500.0,reports/PERF/TEST-junit-jupiter.xml

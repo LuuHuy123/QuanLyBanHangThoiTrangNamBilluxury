@@ -1,0 +1,40 @@
+﻿Mã yêu cầu,Nhóm,Nội dung yêu cầu tái dựng,Số ca,PASS,FAIL,Tỷ lệ PASS,Đánh giá trong phạm vi
+FR-01,Dữ liệu chung,"Chuẩn hóa và kiểm tra mã định danh, điện thoại, địa chỉ; so sánh đối tượng theo mã.",15,15,0,1.0,Đạt các ca liên kết
+FR-02,Tài khoản,"Kiểm tra tên đăng nhập, email, tạo, đọc, sửa và xóa tài khoản; từ chối trùng tên.",13,13,0,1.0,Đạt các ca liên kết
+FR-03,Đăng nhập,"Xác thực thông tin đăng nhập đúng/sai, vai trò đăng nhập và cập nhật lần đăng nhập hợp lệ.",10,10,0,1.0,Đạt các ca liên kết
+FR-04,Tài khoản,"Kiểm tra chính sách mật khẩu và quy trình đổi, đặt lại mật khẩu.",12,10,2,0.8333333333333334,Chưa đạt
+FR-05,Phân quyền,"Quản lý vai trò hợp lệ, thay đổi vai trò và vô hiệu hóa đăng nhập ở lớp nghiệp vụ.",6,6,0,1.0,Đạt các ca liên kết
+FR-06,Khách hàng,"Kiểm tra họ tên, thông tin bắt buộc, trùng điện thoại; thêm, đọc, tìm, sửa và xóa khách hàng.",20,20,0,1.0,Đạt các ca liên kết
+FR-07,Khách hàng,"Điểm tích lũy mặc định, không âm; cộng/trừ hợp lệ, không vượt giới hạn số nguyên hoặc số điểm có.",14,13,1,0.9285714285714286,Chưa đạt
+FR-08,Nhân viên,"Kiểm tra tuổi, ngày sinh, ngày vào làm, email, CCCD và chức vụ.",19,18,1,0.9473684210526315,Chưa đạt
+FR-09,Nhân viên,"Kiểm tra lương, đơn giá theo vai trò/thâm niên, số ca nghỉ; từ chối giá trị sai.",9,8,1,0.8888888888888888,Chưa đạt
+FR-10,Nhân viên,"Thêm, đọc, tìm, sửa nhân viên; không trùng; tạo tài khoản và quản lý lịch làm việc, nghỉ việc.",10,10,0,1.0,Đạt các ca liên kết
+FR-11,Nhà cung cấp,"Kiểm tra mã, tên, điện thoại, email, địa chỉ, người liên hệ và mô tả.",21,21,0,1.0,Đạt các ca liên kết
+FR-12,Nhà cung cấp,"Thêm, đọc, tìm, sửa, ngừng/khôi phục hợp tác; lọc và xem chi tiết nhập hàng.",13,13,0,1.0,Đạt các ca liên kết
+FR-13,Sản phẩm,"Kiểm tra mã, tên, kích cỡ; thêm, đọc và tìm sản phẩm, không trùng tên.",14,14,0,1.0,Đạt các ca liên kết
+FR-14,Sản phẩm,"Kiểm tra giá, giảm giá, lợi nhuận; cập nhật giá và giảm giá hợp lệ.",14,13,1,0.9285714285714286,Chưa đạt
+FR-15,Tồn kho,"Quản lý tồn kho và nhập hàng theo kích cỡ; không âm, không tràn số, đồng bộ tổng tồn, cảnh báo tồn thấp và hoàn tác khi lỗi.",17,15,2,0.8823529411764706,Chưa đạt
+FR-16,Sản phẩm,Xóa sản phẩm chưa phát sinh giao dịch hoặc ngừng/khôi phục bán sản phẩm có lịch sử.,5,5,0,1.0,Đạt các ca liên kết
+FR-17,Hóa đơn,"Khởi tạo và cập nhật giỏ hàng; kiểm tra mã, size, số lượng, đơn giá và tồn kho; lưu hóa đơn chờ, giữ tồn và hoàn tác khi lỗi.",24,23,1,0.9583333333333334,Chưa đạt
+FR-18,Hóa đơn,"Tra cứu, lọc trạng thái và xem chi tiết hóa đơn.",2,2,0,1.0,Đạt các ca liên kết
+FR-19,Thanh toán,"Tính giảm giá, tiền thanh toán, điểm thưởng/đổi điểm; ngăn thanh toán lặp, giỏ rỗng và sửa hóa đơn đã thanh toán.",18,18,0,1.0,Đạt các ca liên kết
+FR-20,Hóa đơn,Hủy/xóa hóa đơn chờ và hoàn tồn; không hủy/xóa hóa đơn đã thanh toán.,7,7,0,1.0,Đạt các ca liên kết
+FR-21,Hóa đơn,Xuất PDF hóa đơn đã thanh toán; từ chối xuất PDF hóa đơn chờ.,2,2,0,1.0,Đạt các ca liên kết
+FR-22,Trả hàng,"Trả hàng hợp lệ, hoàn tiền theo tỷ lệ, hoàn tồn nếu phù hợp; từ chối trả vượt số lượng hoặc hóa đơn chưa thanh toán.",7,7,0,1.0,Đạt các ca liên kết
+FR-23,Dashboard,"Thống kê doanh thu, hóa đơn đã thanh toán, tồn thấp và sản phẩm bán chạy.",6,6,0,1.0,Đạt các ca liên kết
+FR-24,Doanh thu,"Đọc dữ liệu thanh toán/trả hàng; lọc ngày, đối chiếu chi tiết, tổng hợp tháng/năm và xuất PDF.",12,12,0,1.0,Đạt các ca liên kết
+FR-25,Liên nghiệp vụ,"Bán hàng, thanh toán và trả hàng cập nhật nhất quán tồn kho, điểm và doanh thu.",2,2,0,1.0,Đạt các ca liên kết
+NFR-01,Kết nối dữ liệu,"Kết nối JDBC đúng CSDL thử nghiệm, truy vấn được và đóng kết nối.",3,3,0,1.0,Đạt các ca liên kết
+NFR-02,Bảo mật xác thực,"Ngăn đăng nhập tài khoản bị khóa, dùng thông tin xác thực cũ/sai hoặc sai vai trò.",4,2,2,0.5,Chưa đạt
+NFR-03,Bảo mật mật khẩu,"Mật khẩu không lưu dạng rõ, có salt riêng; che mật khẩu trên giao diện; kiểm tra giá trị băm tham chiếu của triển khai hiện tại.",4,3,1,0.75,Chưa đạt
+NFR-04,Kiểm soát truy cập,Giới hạn quyền xem/truy cập/thao tác theo bốn vai trò trong phạm vi giao diện được kiểm thử.,14,14,0,1.0,Đạt các ca liên kết
+NFR-05,Bảo mật đầu vào,"Xử lý chuỗi giống cú pháp SQL như dữ liệu; từ chối đầu vào không hợp lệ, quá dài hoặc tràn số.",12,12,0,1.0,Đạt các ca liên kết
+NFR-06,Phiên đăng nhập,Đăng xuất kết thúc phiên; không kế thừa quyền hoặc tạo phiên thành công khi xác thực thất bại.,4,4,0,1.0,Đạt các ca liên kết
+NFR-07,Bảo mật dữ liệu,"Không lộ thông tin xác thực qua log, biểu diễn đối tượng hoặc hộp thoại trợ giúp.",3,2,1,0.6666666666666666,Chưa đạt
+NFR-08,Cấu hình an toàn,Áp dụng quyền tối thiểu cho kết nối CSDL và xác thực chứng chỉ khi mã hóa JDBC.,2,0,2,0.0,Chưa đạt
+NFR-09,Hiệu năng đọc,Thời gian phản hồi P95 cho kết nối/truy vấn đọc và tìm kiếm đạt ngưỡng kiểm thử từng ca.,8,8,0,1.0,Đạt các ca liên kết
+NFR-10,Hiệu năng giao diện,Thời gian phản hồi P95 đăng nhập và mở/lọc màn hình đạt ngưỡng từng ca.,7,7,0,1.0,Đạt các ca liên kết
+NFR-11,Tải đồng thời,Tải đọc hỗn hợp với 1/5/10 luồng và đọc hóa đơn với 5 luồng đạt tiêu chí từng ca.,4,4,0,1.0,Đạt các ca liên kết
+NFR-12,Hiệu năng giao dịch,"Các giao dịch lưu, thanh toán, trả hàng, hủy hóa đơn đạt ngưỡng P95 và kiểm tra nghiệp vụ từng ca.",5,5,0,1.0,Đạt các ca liên kết
+NFR-13,Tải cao,Tải đọc hỗn hợp 20/30 luồng đạt ngưỡng từng ca; không suy rộng thành công suất cực đại.,2,2,0,1.0,Đạt các ca liên kết
+NFR-14,Ổn định ngắn hạn,"5 luồng, 60 lần đọc mỗi luồng, nhịp 3 giây, đạt tiêu chí P95 và tỷ lệ lỗi của ca.",1,1,0,1.0,Đạt các ca liên kết
