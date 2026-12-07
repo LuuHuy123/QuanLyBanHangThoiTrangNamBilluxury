@@ -662,20 +662,14 @@ public class SanPham {
             try (PreparedStatement ps1 = conn.prepareStatement(sqlInsertNhap);
                  PreparedStatement ps2 = conn.prepareStatement(sqlUpdateSp);
                  PreparedStatement ps3 = conn.prepareStatement(sqlMergeSize)) {
-
-                ps1.setString(1, maNCC);
-                ps1.setString(2, maSanPham);
-                ps1.setString(3, kichCo);
-                ps1.setInt(4, soLuongNhap);
-                ps1.setDouble(5, giaNhap);
-                ps1.executeUpdate();
-
+                
                 ps2.setString(1, tenSanPham);
                 ps2.setString(2, maNCC);
                 ps2.setDouble(3, giaNhap);
                 ps2.setString(4, maSanPham);
                 int rows = ps2.executeUpdate();
-                if (rows == 0) throw new IllegalArgumentException("Không tìm thấy sản phẩm để nhập hàng: " + maSanPham);
+                if (rows == 0)
+                    throw new IllegalArgumentException("Không tìm thấy sản phẩm để nhập hàng: " + maSanPham);
 
                 ps3.setString(1, maSanPham);
                 ps3.setString(2, kichCo);
@@ -685,8 +679,16 @@ public class SanPham {
                 ps3.setInt(6, soLuongNhap);
                 ps3.executeUpdate();
 
+                ps1.setString(1, maNCC);
+                ps1.setString(2, maSanPham);
+                ps1.setString(3, kichCo);
+                ps1.setInt(4, soLuongNhap);
+                ps1.setDouble(5, giaNhap);
+                ps1.executeUpdate();
+
                 dongBoTongTon(conn, maSanPham);
                 conn.commit();
+
             } catch (Exception ex) {
                 conn.rollback();
                 throw ex;
