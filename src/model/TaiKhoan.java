@@ -192,23 +192,28 @@ public class TaiKhoan {
         this.trangThai = trangThai;
     }
 
-    // ===== Đổi mật khẩu với xác minh mật khẩu cũ =====
+    
     public void doiMatKhau(String matKhauCu, String matKhauMoi) {
         if (!hashSHA256(matKhauCu).equals(this.matKhau))
             throw new IllegalArgumentException("Mật khẩu cũ không đúng.");
-        if (matKhauMoi == null || matKhauMoi.length() < 6)
+
+        if (matKhauMoi == null || matKhauMoi.trim().isEmpty() || matKhauMoi.length() < 6)
             throw new IllegalArgumentException("Mật khẩu mới phải có ít nhất 6 ký tự.");
+
         if (matKhauCu.equals(matKhauMoi))
             throw new IllegalArgumentException("Mật khẩu mới phải khác mật khẩu cũ.");
+
         this.matKhau = hashSHA256(matKhauMoi);
     }
 
     // ===== Reset mật khẩu (chỉ ADMIN dùng) =====
     public void resetMatKhau(String matKhauMoi) {
-        if (matKhauMoi == null || matKhauMoi.length() < 6)
+        if (matKhauMoi == null || matKhauMoi.trim().isEmpty() || matKhauMoi.length() < 6)
             throw new IllegalArgumentException("Mật khẩu mới phải có ít nhất 6 ký tự.");
+
         this.matKhau = hashSHA256(matKhauMoi);
     }
+
 
     // ===== Hash SHA-256 =====
     public static String hashSHA256(String input) {
