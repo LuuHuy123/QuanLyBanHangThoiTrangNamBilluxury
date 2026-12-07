@@ -484,26 +484,7 @@ public class LoginFrame extends JFrame {
     }
 
     private LoginResult xacThucTaiKhoan(String taiKhoan, String matKhau) throws Exception {
-
-        try {
-            LoginResult result = dangNhapBangTaiKhoan(taiKhoan, matKhau);
-
-            if (result != null) {
-                return result;
-            }
-
-        } catch (Exception e) {
-            System.out.println("Không đăng nhập được bằng bảng TaiKhoan: " + e.getMessage());
-        }
-
-        // Fallback chắc chắn theo yêu cầu: nhân viên đăng nhập bằng SĐT + CCCD.
-        // Nếu bảng TaiKhoan chưa đồng bộ hoặc mật khẩu đang lưu dạng cũ, vẫn cho đăng nhập đúng theo bảng NhanVien.
-        LoginResult nvResult = dangNhapBangNhanVien(taiKhoan, matKhau);
-        if (nvResult != null) {
-            return nvResult;
-        }
-
-        return null;
+        return dangNhapBangTaiKhoan(taiKhoan, matKhau);
     }
 
 
